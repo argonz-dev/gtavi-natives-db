@@ -477,17 +477,17 @@
   },
   {
     "hash": "0x33E80177B03DA5B6",
-    "vimp_name": "N_0x33e80177b03da5b6",
-    "discovered_name": "APPLY_SHOP_ITEM_TO_PED",
+    "vimp_name": "PedApplyOutfitRequest",
+    "discovered_name": "PED_APPLY_OUTFIT_REQUEST",
     "confidence": "verified_static",
-    "category": "char_selector_wardrobe",
+    "category": "wardrobe_outfit",
     "ret": "b",
     "sig": "eaib",
     "wrapper_rva": "0x03E82A30",
     "impl_rva": "0x03EB8F90",
-    "evidence": "2-hop trace from wrapper 0x3E82A30 -> 0x3EB8F90 -> apply_metaped_item_direct (0x19E4E60).",
-    "notes": "Applies a streamed MetaPed clothing/wardrobe item handle to a ped. Exact 2nd arg ('a') 12-byte/handle struct layout requires runtime check.",
-    "lua_example": "-- Citizen.InvokeNative(0x33E80177B03DA5B6, ped, itemHandlePtr, variationIdx, true)"
+    "evidence": "Wrapper 0x03E82A30 verified by ReVIved-MP / viper-layout (PED_APPLY_OUTFIT_REQUEST); applies a loaded outfit request to a ped.",
+    "notes": "Applies a loaded outfit request onto the target ped.",
+    "lua_example": "PedApplyOutfitRequest(ped, lo, hi, false)"
   },
   {
     "hash": "0xD91AA37E72B91618",
@@ -603,17 +603,17 @@
   },
   {
     "hash": "0x702229C7017811F7",
-    "vimp_name": "N_0x702229c7017811f7",
-    "discovered_name": "METAPED_COMPOSER_ADD_ITEM",
+    "vimp_name": "OutfitAddItem",
+    "discovered_name": "OUTFIT_ADD_ITEM",
     "confidence": "verified_static",
-    "category": "char_selector_wardrobe",
+    "category": "wardrobe_outfit",
     "ret": "b",
     "sig": "ia",
     "wrapper_rva": "0x03E82810",
     "impl_rva": "0x03EB9560",
-    "evidence": "2-hop trace from 0x3E82810 -> 0x3EB9560 to metaped_composer_add_item (0x1D8E120).",
-    "notes": "Adds a clothing/component item to a MetaPed composer context.",
-    "lua_example": "-- Citizen.InvokeNative(0x702229C7017811F7, composerId, itemHandlePtr)"
+    "evidence": "Wrapper 0x03E82810 verified by ReVIved-MP / viper-layout (OUTFIT_ADD_ITEM); adds a packed (hash | variant << 32) item to an outfit.",
+    "notes": "Adds a wardrobe item hash + variant bitfield to an outfit handle.",
+    "lua_example": "OutfitAddItem(outfit, itemHash)"
   },
   {
     "hash": "0x3E3C457F9E0D201B",
@@ -796,5 +796,75 @@
     "evidence": "1-hop from wrapper 0x3E85DA0 to get_blip_from_entity (0x3EB1550).",
     "notes": "Gets the radar blip handle attached to an entity/player.",
     "lua_example": "local blip = Citizen.InvokeNative(0xABBC7BD3B2060572, entity)"
+  },
+  {
+    "hash": "0xF3C87E2F9F2FF6B1",
+    "vimp_name": "OutfitCreate",
+    "discovered_name": "OUTFIT_CREATE",
+    "confidence": "verified_static",
+    "category": "wardrobe_outfit",
+    "ret": "i",
+    "sig": "",
+    "wrapper_rva": "0x03E8F4A0",
+    "impl_rva": "0x03E99A40",
+    "evidence": "Wrapper 0x03E8F4A0 verified by ReVIved-MP / viper-layout (OUTFIT_CREATE); creates an outfit pool handle.",
+    "notes": "Creates a temporary script outfit handle (OWNER_SCRIPT = 6). Release with OutfitRelease when finished.",
+    "lua_example": "local outfit = OutfitCreate()"
+  },
+  {
+    "hash": "0x8D7FC24751107432",
+    "vimp_name": "OutfitRelease",
+    "discovered_name": "OUTFIT_RELEASE",
+    "confidence": "verified_static",
+    "category": "wardrobe_outfit",
+    "ret": "-",
+    "sig": "i",
+    "wrapper_rva": "0x03E8EE50",
+    "impl_rva": "0x03E9A140",
+    "evidence": "Wrapper 0x03E8EE50 verified by ReVIved-MP / viper-layout (OUTFIT_RELEASE); releases an outfit pool handle.",
+    "notes": "Releases an outfit handle created via OutfitCreate.",
+    "lua_example": "OutfitRelease(outfit)"
+  },
+  {
+    "hash": "0xB50C7619AE6B8700",
+    "vimp_name": "OutfitCapturePed",
+    "discovered_name": "OUTFIT_CAPTURE_PED",
+    "confidence": "verified_static",
+    "category": "wardrobe_outfit",
+    "ret": "b",
+    "sig": "ei",
+    "wrapper_rva": "0x03E83710",
+    "impl_rva": "0x03EB82B0",
+    "evidence": "Wrapper 0x03E83710 verified by ReVIved-MP / viper-layout (OUTFIT_CAPTURE_PED); captures a ped's MetaPed outfit items and refs.",
+    "notes": "Captures the target ped's current outfit into an outfit handle.",
+    "lua_example": "local ok = OutfitCapturePed(PlayerPedId(), outfit)"
+  },
+  {
+    "hash": "0xAFA09F8BEEEE7FB7",
+    "vimp_name": "OutfitRequestId",
+    "discovered_name": "OUTFIT_REQUEST_ID",
+    "confidence": "verified_static",
+    "category": "wardrobe_outfit",
+    "ret": "e",
+    "sig": "i",
+    "wrapper_rva": "0x03E84BB0",
+    "impl_rva": "0x03EB31A0",
+    "evidence": "Wrapper 0x03E84BB0 verified by ReVIved-MP / viper-layout (OUTFIT_REQUEST_ID); returns streaming request id for an outfit handle.",
+    "notes": "Returns a 12-byte streaming request identifier (lo/hi) for an outfit.",
+    "lua_example": "local req = OutfitRequestId(outfit)"
+  },
+  {
+    "hash": "0xFCB8DFE9665755DB",
+    "vimp_name": "OutfitRequestIsLoaded",
+    "discovered_name": "OUTFIT_REQUEST_IS_LOADED",
+    "confidence": "verified_static",
+    "category": "wardrobe_outfit",
+    "ret": "b",
+    "sig": "ai",
+    "wrapper_rva": "0x03E89020",
+    "impl_rva": "0x03EAECF0",
+    "evidence": "Wrapper 0x03E89020 verified by ReVIved-MP / viper-layout (OUTFIT_REQUEST_IS_LOADED); polls outfit streaming readiness.",
+    "notes": "Checks whether a streamed outfit request has finished loading.",
+    "lua_example": "local ready = OutfitRequestIsLoaded(lo, hi)"
   }
 ]

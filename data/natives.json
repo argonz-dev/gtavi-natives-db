@@ -19549,17 +19549,17 @@
   },
   {
     "hash": "0x33E80177B03DA5B6",
-    "vimp_name": "N_0x33e80177b03da5b6",
-    "name": "APPLY_SHOP_ITEM_TO_PED",
+    "vimp_name": "PedApplyOutfitRequest",
+    "name": "PED_APPLY_OUTFIT_REQUEST",
     "ret": "b",
     "sig": "eaib",
     "confidence": "verified_static",
-    "category": "char_selector_wardrobe",
+    "category": "wardrobe_outfit",
     "wrapper_rva": "0x03E82A30",
     "wrapper_size": 119,
     "impl_rva": "0x03EB8F90",
     "rva_matches": [],
-    "notes": "Applies a streamed MetaPed clothing/wardrobe item handle to a ped. Exact 2nd arg ('a') 12-byte/handle struct layout requires runtime check."
+    "notes": "Applies a loaded outfit request onto the target ped."
   },
   {
     "hash": "0x33F3AD9A608AC56E",
@@ -42045,17 +42045,17 @@
   },
   {
     "hash": "0x702229C7017811F7",
-    "vimp_name": "N_0x702229c7017811f7",
-    "name": "METAPED_COMPOSER_ADD_ITEM",
+    "vimp_name": "OutfitAddItem",
+    "name": "OUTFIT_ADD_ITEM",
     "ret": "b",
     "sig": "ia",
     "confidence": "verified_static",
-    "category": "char_selector_wardrobe",
+    "category": "wardrobe_outfit",
     "wrapper_rva": "0x03E82810",
     "wrapper_size": 86,
     "impl_rva": "0x03EB9560",
     "rva_matches": [],
-    "notes": "Adds a clothing/component item to a MetaPed composer context."
+    "notes": "Adds a wardrobe item hash + variant bitfield to an outfit handle."
   },
   {
     "hash": "0x7030AF245D52AA90",
@@ -52569,17 +52569,17 @@
   },
   {
     "hash": "0x8D7FC24751107432",
-    "vimp_name": "N_0x8d7fc24751107432",
-    "name": "N_0x8d7fc24751107432",
+    "vimp_name": "OutfitRelease",
+    "name": "OUTFIT_RELEASE",
     "ret": "-",
     "sig": "i",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "wardrobe_outfit",
     "wrapper_rva": "0x03E8EE50",
     "wrapper_size": 72,
     "impl_rva": "0x03E9A140",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Releases an outfit handle created via OutfitCreate."
   },
   {
     "hash": "0x8D855A807AA0B5BB",
@@ -65077,17 +65077,17 @@
   },
   {
     "hash": "0xAFA09F8BEEEE7FB7",
-    "vimp_name": "N_0xafa09f8beeee7fb7",
-    "name": "N_0xafa09f8beeee7fb7",
+    "vimp_name": "OutfitRequestId",
+    "name": "OUTFIT_REQUEST_ID",
     "ret": "e",
     "sig": "i",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "wardrobe_outfit",
     "wrapper_rva": "0x03E84BB0",
     "wrapper_size": 98,
     "impl_rva": "0x03EB31A0",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Returns a 12-byte streaming request identifier (lo/hi) for an outfit."
   },
   {
     "hash": "0xAFA6B4522B4C26F0",
@@ -67269,17 +67269,17 @@
   },
   {
     "hash": "0xB50C7619AE6B8700",
-    "vimp_name": "N_0xb50c7619ae6b8700",
-    "name": "N_0xb50c7619ae6b8700",
+    "vimp_name": "OutfitCapturePed",
+    "name": "OUTFIT_CAPTURE_PED",
     "ret": "b",
     "sig": "ei",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "wardrobe_outfit",
     "wrapper_rva": "0x03E83710",
     "wrapper_size": 96,
     "impl_rva": "0x03EB82B0",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Captures the target ped's current outfit into an outfit handle."
   },
   {
     "hash": "0xB51AA43C1C6F19CA",
@@ -91297,17 +91297,17 @@
   },
   {
     "hash": "0xF3C87E2F9F2FF6B1",
-    "vimp_name": "N_0xf3c87e2f9f2ff6b1",
-    "name": "N_0xf3c87e2f9f2ff6b1",
+    "vimp_name": "OutfitCreate",
+    "name": "OUTFIT_CREATE",
     "ret": "i",
     "sig": "",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "wardrobe_outfit",
     "wrapper_rva": "0x03E8F4A0",
     "wrapper_size": 85,
     "impl_rva": "0x03E99A40",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Creates a temporary script outfit handle (OWNER_SCRIPT = 6). Release with OutfitRelease when finished."
   },
   {
     "hash": "0xF3D1E646C85D1103",
@@ -94905,17 +94905,17 @@
   },
   {
     "hash": "0xFCB8DFE9665755DB",
-    "vimp_name": "N_0xfcb8dfe9665755db",
-    "name": "N_0xfcb8dfe9665755db",
+    "vimp_name": "OutfitRequestIsLoaded",
+    "name": "OUTFIT_REQUEST_IS_LOADED",
     "ret": "b",
     "sig": "ai",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "wardrobe_outfit",
     "wrapper_rva": "0x03E89020",
     "wrapper_size": 97,
     "impl_rva": "0x03EAECF0",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Checks whether a streamed outfit request has finished loading."
   },
   {
     "hash": "0xFCBF9A1833FF0D29",

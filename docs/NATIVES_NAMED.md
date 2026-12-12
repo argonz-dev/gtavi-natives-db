@@ -1,11 +1,10 @@
 # Named & Discovered GTA VI Natives (Build 1.0.2.1)
 
-Total entries in this index: **2177** (out of **6832** total natives).
+Total entries in this index: **2182** (out of **6832** total natives).
 
 | Hash | Name | VI:MP Name | Ret | Sig | Wrapper RVA | Confidence | Notes |
 | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :--- |
 | `0xF3043095112DFF9F` | `ADD_PED_TO_PLAYER_GROUP` | `N_0xf3043095112dff9f` | `-` | `eebb` | `0x04BD3DE0` | `verified_static` | Matched engine RVA target(s): add_ped_to_player_group |
-| `0x33E80177B03DA5B6` | `APPLY_SHOP_ITEM_TO_PED` | `N_0x33e80177b03da5b6` | `b` | `eaib` | `0x03E82A30` | `verified_static` | Applies a streamed MetaPed clothing/wardrobe item handle to a ped. Exact 2nd arg ('a') 12-byte/handle struct layout requires runtime check. |
 | `0xF8D9720AB9633C40` | `APPLY_VEH_MOD_ITEM_BY_HASH` | `N_0xf8d9720ab9633c40` | `-` | `ei` | `0x04A7E390` | `verified_static` | Matched engine RVA target(s): apply_veh_mod_item_by_hash |
 | `0x2BFDD4D201674F42` | `AUDIO_IS_AMBIENT_SPEECH_PLAYING` | `N_0x2bfdd4d201674f42` | `b` | `e` | `0x03CD4730` | `verified_static` | Matched engine RVA target(s): audio_is_ambient_speech_playing |
 | `0x8CC3E571D2F493D1` | `AUDIO_PLAY_SOUND_HASH_ON_PED` | `N_0x8cc3e571d2f493d1` | `-` | `ei` | `0x03CD7B40` | `verified_static` | Matched engine RVA target(s): audio_play_sound_hash_on_ped |
@@ -1091,7 +1090,6 @@ Total entries in this index: **2177** (out of **6832** total natives).
 | `0x60C8B2411C930723` | `LAUNCH_UIAPP_WITH_DEEPLINK` | `N_0x60c8b2411c930723` | `a` | `eiai` | `0x044CCCF0` | `verified_static` | Launches a UIApp with full deeplink struct and returns handle/status. |
 | `0x389BC6BE95B2DDB0` | `LoadCameraDataDict` | `LoadCameraDataDict` | `-` | `i` | `0x03CD4C30` | `named_upstream` |  |
 | `0x5B0D1BD10525D76C` | `LowerForkliftForks` | `LowerForkliftForks` | `-` | `e` | `0x04A8BB50` | `named_upstream` |  |
-| `0x702229C7017811F7` | `METAPED_COMPOSER_ADD_ITEM` | `N_0x702229c7017811f7` | `b` | `ia` | `0x03E82810` | `verified_static` | Adds a clothing/component item to a MetaPed composer context. |
 | `0x3E3C457F9E0D201B` | `METAPED_COMPOSER_ADD_ITEM_EX` | `N_0x3e3c457f9e0d201b` | `b` | `iia` | `0x03E82870` | `verified_static` | Extended MetaPed composer item addition with extra category/slot integer. |
 | `0x0D705C30D6E46F42` | `METAPED_SET_HANDLE_LOD_MASK` | `N_0x0d705c30d6e46f42` | `a` | `eiai` | `0x03E8F640` | `verified_static` | Updates LOD mask / handle info for a ped MetaPed item. |
 | `0x540105F37D54FE21` | `MOBILE_PHONE_TASK_HELPER_A` | `N_0x540105f37d54fe21` | `-` | `ea` | `0x04C128E0` | `verified_static` | Touches mobile phone task core. |
@@ -1154,9 +1152,16 @@ Total entries in this index: **2177** (out of **6832** total natives).
 | `0x63C1863CA574FEE6` | `NewLoadSceneStop` | `NewLoadSceneStop` | `-` | `` | `0x044608B0` | `named_upstream` |  |
 | `0x6E0B837F3F717FB3` | `NumCrimesSuppressed` | `NumCrimesSuppressed` | `i` | `eh` | `0x03E8E710` | `named_upstream` |  |
 | `0x25901836201CCD5A` | `NumPixelsVisibleAtTrackedPoint` | `NumPixelsVisibleAtTrackedPoint` | `i` | `i` | `0x03C0F860` | `named_upstream` |  |
+| `0x702229C7017811F7` | `OUTFIT_ADD_ITEM` | `OutfitAddItem` | `b` | `ia` | `0x03E82810` | `verified_static` | Adds a wardrobe item hash + variant bitfield to an outfit handle. |
+| `0xB50C7619AE6B8700` | `OUTFIT_CAPTURE_PED` | `OutfitCapturePed` | `b` | `ei` | `0x03E83710` | `verified_static` | Captures the target ped's current outfit into an outfit handle. |
+| `0xF3C87E2F9F2FF6B1` | `OUTFIT_CREATE` | `OutfitCreate` | `i` | `` | `0x03E8F4A0` | `verified_static` | Creates a temporary script outfit handle (OWNER_SCRIPT = 6). Release with OutfitRelease when finished. |
+| `0x8D7FC24751107432` | `OUTFIT_RELEASE` | `OutfitRelease` | `-` | `i` | `0x03E8EE50` | `verified_static` | Releases an outfit handle created via OutfitCreate. |
+| `0xAFA09F8BEEEE7FB7` | `OUTFIT_REQUEST_ID` | `OutfitRequestId` | `e` | `i` | `0x03E84BB0` | `verified_static` | Returns a 12-byte streaming request identifier (lo/hi) for an outfit. |
+| `0xFCB8DFE9665755DB` | `OUTFIT_REQUEST_IS_LOADED` | `OutfitRequestIsLoaded` | `b` | `ai` | `0x03E89020` | `verified_static` | Checks whether a streamed outfit request has finished loading. |
 | `0x0E606D855241B7F6` | `OnlyCleanUpObjectWhenOutOfRange` | `OnlyCleanUpObjectWhenOutOfRange` | `-` | `e` | `0x04C16020` | `named_upstream` |  |
 | `0x450048896ACC781D` | `OpenReportugcMenu` | `OpenReportugcMenu` | `-` | `` | `0x044CC2B0` | `named_upstream` |  |
 | `0xD9461ED4177AB5BC` | `OpenSequenceTask` | `OpenSequenceTask` | `-` | `a` | `0x044C1380` | `named_upstream` |  |
+| `0x33E80177B03DA5B6` | `PED_APPLY_OUTFIT_REQUEST` | `PedApplyOutfitRequest` | `b` | `eaib` | `0x03E82A30` | `verified_static` | Applies a loaded outfit request onto the target ped. |
 | `0x0D0B08D30A857C71` | `PED_GET_METAB_3A4` | `N_0x0d0b08d30a857c71` | `f` | `e` | `0x04BCDC20` | `verified_static` | Matched engine RVA target(s): ped_get_metab_3a4 |
 | `0x3A50383585BB93AA` | `PED_REPLENISH_ARMOR` | `N_0x3a50383585bb93aa` | `-` | `ei` | `0x04BD7960` | `verified_static` | Sets or replenishes ped armor value (vests / police loadout items). |
 | `0xEBD9415696ACCF5C` | `PED_RESET_METAB_374` | `N_0xebd9415696accf5c` | `-` | `e` | `0x04BC8440` | `verified_static` | Matched engine RVA target(s): ped_reset_metab_374 |
