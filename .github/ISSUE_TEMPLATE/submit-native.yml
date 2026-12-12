@@ -1,0 +1,48 @@
+name: Submit Discovered Native
+description: Contribute a newly identified or runtime-verified GTA VI native hash
+title: "[Native] 0x... -> PROVISIONAL_NAME"
+labels: ["native-submission", "triage"]
+body:
+  - type: input
+    id: hash
+    attributes:
+      label: 64-bit Native Hash
+      description: Full 16-hex-digit hash with 0x prefix
+      placeholder: "0xC05AC6E32BFBAC7F"
+    validations:
+      required: true
+  - type: input
+    id: proposed_name
+    attributes:
+      label: Proposed Native Name
+      description: Use SCREAMING_SNAKE_CASE
+      placeholder: "LAUNCH_UIAPP_BY_HASH"
+    validations:
+      required: true
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: Verification Tier
+      options:
+        - verified_runtime
+        - verified_static
+        - candidate
+    validations:
+      required: true
+  - type: input
+    id: sig
+    attributes:
+      label: Argument Signature & Return Type
+      placeholder: "ret=b, sig=i"
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence (Disassembly / RVA / Runtime Test)
+      description: Share wrapper_rva, impl_rva, callees, or Lua test output
+    validations:
+      required: true
+  - type: textarea
+    id: lua_example
+    attributes:
+      label: VI:MP Lua Example (Optional)
+      render: lua

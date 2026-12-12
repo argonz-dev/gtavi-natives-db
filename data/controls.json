@@ -1,0 +1,303 @@
+[
+  {
+    "name": "INPUT_RADIAL_MENU_NAV_UD",
+    "hash": "0xBA60039F",
+    "category": "wheel_radial",
+    "rdata_rva": "0x06191274",
+    "offset_from_input_phone": -172
+  },
+  {
+    "name": "INPUT_RADIAL_MENU_NAV_LR",
+    "hash": "0x390948DC",
+    "category": "wheel_radial",
+    "rdata_rva": "0x06191278",
+    "offset_from_input_phone": -168
+  },
+  {
+    "name": "INPUT_RADIAL_MENU_SLOT_NAV_NEXT",
+    "hash": "0xE71F89B8",
+    "category": "wheel_radial",
+    "rdata_rva": "0x0619127C",
+    "offset_from_input_phone": -164
+  },
+  {
+    "name": "INPUT_RADIAL_MENU_SLOT_NAV_PREV",
+    "hash": "0x93D6723F",
+    "category": "wheel_radial",
+    "rdata_rva": "0x06191280",
+    "offset_from_input_phone": -160
+  },
+  {
+    "name": "INPUT_SELECT_NEXT_WHEEL",
+    "hash": "0x77E56FB3",
+    "category": "wheel_radial",
+    "rdata_rva": "0x061912A0",
+    "offset_from_input_phone": -128
+  },
+  {
+    "name": "INPUT_SELECT_ITEM_WHEEL",
+    "hash": "0x1F6D95E5",
+    "category": "wheel_radial",
+    "rdata_rva": "0x061912A4",
+    "offset_from_input_phone": -124
+  },
+  {
+    "name": "INPUT_SELECT_NEXT_WEAPON",
+    "hash": "0xD0842EDF",
+    "category": "wheel_radial",
+    "rdata_rva": "0x061912D0",
+    "offset_from_input_phone": -80
+  },
+  {
+    "name": "INPUT_SELECT_PREV_WEAPON",
+    "hash": "0xF78D7337",
+    "category": "wheel_radial",
+    "rdata_rva": "0x061912D4",
+    "offset_from_input_phone": -76
+  },
+  {
+    "name": "INPUT_CHARACTER_WHEEL",
+    "hash": "0x972F8D1E",
+    "category": "wheel_radial",
+    "rdata_rva": "0x061912E0",
+    "offset_from_input_phone": -64
+  },
+  {
+    "name": "INPUT_ATTACK",
+    "hash": "0x07CE1E61",
+    "category": "combat_interact",
+    "rdata_rva": "0x0619130C",
+    "offset_from_input_phone": -20
+  },
+  {
+    "name": "INPUT_AIM",
+    "hash": "0xF84FA74F",
+    "category": "combat_interact",
+    "rdata_rva": "0x06191310",
+    "offset_from_input_phone": -16
+  },
+  {
+    "name": "INPUT_PHONE",
+    "hash": "0x4CF871D0",
+    "category": "phone",
+    "rdata_rva": "0x06191320",
+    "offset_from_input_phone": 0
+  },
+  {
+    "name": "INPUT_SPECIAL_ABILITY",
+    "hash": "0xCEE12B50",
+    "category": "combat_interact",
+    "rdata_rva": "0x0619132C",
+    "offset_from_input_phone": 12
+  },
+  {
+    "name": "INPUT_TOGGLE_HOLSTER",
+    "hash": "0xB238FE0B",
+    "category": "combat_interact",
+    "rdata_rva": "0x06191360",
+    "offset_from_input_phone": 64
+  },
+  {
+    "name": "INPUT_OPEN_WHEEL_MENU",
+    "hash": "0xAC4BD4F1",
+    "category": "wheel_radial",
+    "rdata_rva": "0x06191368",
+    "offset_from_input_phone": 72
+  },
+  {
+    "name": "INPUT_RELOAD",
+    "hash": "0xE30CD707",
+    "category": "combat_interact",
+    "rdata_rva": "0x061913A4",
+    "offset_from_input_phone": 132
+  },
+  {
+    "name": "INPUT_HUD_SPECIAL",
+    "hash": "0x580C4473",
+    "category": "hud_frontend",
+    "rdata_rva": "0x061913B0",
+    "offset_from_input_phone": 144
+  },
+  {
+    "name": "INPUT_CONTEXT",
+    "hash": "0xB73BCA77",
+    "category": "combat_interact",
+    "rdata_rva": "0x061913D4",
+    "offset_from_input_phone": 180
+  },
+  {
+    "name": "INPUT_CONTEXT_SECONDARY",
+    "hash": "0xF19BE385",
+    "category": "combat_interact",
+    "rdata_rva": "0x061913D8",
+    "offset_from_input_phone": 184
+  },
+  {
+    "name": "INPUT_DROP_WEAPON",
+    "hash": "0x7DBCD016",
+    "category": "combat_interact",
+    "rdata_rva": "0x061913E8",
+    "offset_from_input_phone": 200
+  },
+  {
+    "name": "INPUT_DROP_AMMO",
+    "hash": "0x4E42696E",
+    "category": "combat_interact",
+    "rdata_rva": "0x061913EC",
+    "offset_from_input_phone": 204
+  },
+  {
+    "name": "INPUT_SELECT_RADAR_MODE",
+    "hash": "0x0F39B3D4",
+    "category": "hud_frontend",
+    "rdata_rva": "0x06191448",
+    "offset_from_input_phone": 296
+  },
+  {
+    "name": "INPUT_VEH_NEXT_RADIO",
+    "hash": "0x22E0F7E7",
+    "category": "vehicle",
+    "rdata_rva": "0x061914F4",
+    "offset_from_input_phone": 468
+  },
+  {
+    "name": "INPUT_VEH_PREV_RADIO",
+    "hash": "0x9785CE13",
+    "category": "vehicle",
+    "rdata_rva": "0x061914F8",
+    "offset_from_input_phone": 472
+  },
+  {
+    "name": "INPUT_VEH_SELECT_NEXT_WEAPON",
+    "hash": "0x889A626F",
+    "category": "vehicle",
+    "rdata_rva": "0x06191534",
+    "offset_from_input_phone": 532
+  },
+  {
+    "name": "INPUT_VEH_SELECT_PREV_WEAPON",
+    "hash": "0x0C97BAC7",
+    "category": "vehicle",
+    "rdata_rva": "0x06191538",
+    "offset_from_input_phone": 536
+  },
+  {
+    "name": "INPUT_SELECT_WEAPON_UNARMED",
+    "hash": "0x1F6EEB0F",
+    "category": "wheel_radial",
+    "rdata_rva": "0x061917F0",
+    "offset_from_input_phone": 1232
+  },
+  {
+    "name": "INPUT_SELECT_WEAPON_MELEE",
+    "hash": "0x109E6852",
+    "category": "wheel_radial",
+    "rdata_rva": "0x061917F4",
+    "offset_from_input_phone": 1236
+  },
+  {
+    "name": "INPUT_SELECT_WEAPON_HANDGUN",
+    "hash": "0x184960E3",
+    "category": "wheel_radial",
+    "rdata_rva": "0x061917F8",
+    "offset_from_input_phone": 1240
+  },
+  {
+    "name": "INPUT_SELECT_WEAPON_SHOTGUN",
+    "hash": "0x76D3EA05",
+    "category": "wheel_radial",
+    "rdata_rva": "0x061917FC",
+    "offset_from_input_phone": 1244
+  },
+  {
+    "name": "INPUT_SELECT_WEAPON_SMG",
+    "hash": "0xCEF1BB48",
+    "category": "wheel_radial",
+    "rdata_rva": "0x06191800",
+    "offset_from_input_phone": 1248
+  },
+  {
+    "name": "INPUT_SELECT_WEAPON_AUTO_RIFLE",
+    "hash": "0x05EEA9D0",
+    "category": "wheel_radial",
+    "rdata_rva": "0x06191804",
+    "offset_from_input_phone": 1252
+  },
+  {
+    "name": "INPUT_SELECT_WEAPON_SNIPER",
+    "hash": "0x96C61FDF",
+    "category": "wheel_radial",
+    "rdata_rva": "0x06191808",
+    "offset_from_input_phone": 1256
+  },
+  {
+    "name": "INPUT_SELECT_WEAPON_HEAVY",
+    "hash": "0x3D1675C3",
+    "category": "wheel_radial",
+    "rdata_rva": "0x0619180C",
+    "offset_from_input_phone": 1260
+  },
+  {
+    "name": "INPUT_SELECT_WEAPON_SPECIAL",
+    "hash": "0xC41ECEF8",
+    "category": "wheel_radial",
+    "rdata_rva": "0x06191810",
+    "offset_from_input_phone": 1264
+  },
+  {
+    "name": "INPUT_CELLPHONE_CANCEL",
+    "hash": "0xDD833287",
+    "category": "phone",
+    "rdata_rva": "0x0619181C",
+    "offset_from_input_phone": 1276
+  },
+  {
+    "name": "INPUT_FRONTEND_PAUSE",
+    "hash": "0xD82E0BD2",
+    "category": "hud_frontend",
+    "rdata_rva": "0x06191868",
+    "offset_from_input_phone": 1352
+  },
+  {
+    "name": "INPUT_FRONTEND_PAUSE_ALTERNATE",
+    "hash": "0x4A903C11",
+    "category": "hud_frontend",
+    "rdata_rva": "0x0619186C",
+    "offset_from_input_phone": 1356
+  },
+  {
+    "name": "INPUT_FRONTEND_SOCIAL_CLUB",
+    "hash": "0x064D1698",
+    "category": "hud_frontend",
+    "rdata_rva": "0x0619189C",
+    "offset_from_input_phone": 1404
+  },
+  {
+    "name": "INPUT_PREV_WEAPON",
+    "hash": "0xCC1075A7",
+    "category": "wheel_radial",
+    "rdata_rva": "0x06191988",
+    "offset_from_input_phone": 1640
+  },
+  {
+    "name": "INPUT_NEXT_WEAPON",
+    "hash": "0xFD0F0C2C",
+    "category": "wheel_radial",
+    "rdata_rva": "0x0619198C",
+    "offset_from_input_phone": 1644
+  },
+  {
+    "name": "INPUT_INTERACT_LOCKON",
+    "hash": "0xF8982F00",
+    "category": "combat_interact",
+    "rdata_rva": "0x06191A80",
+    "offset_from_input_phone": 1888
+  },
+  {
+    "name": "INPUT_QUICK_USE_ITEM",
+    "hash": "0xC1989F95",
+    "category": "wheel_radial",
+    "rdata_rva": "0x06191BCC",
+    "offset_from_input_phone": 2220
+  }
+]

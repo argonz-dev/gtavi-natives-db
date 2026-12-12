@@ -1,0 +1,17 @@
+name: Request Native Research
+description: Request binary analysis to find a native hash or control action for a specific game feature
+title: "[Request] Feature name"
+labels: ["research-request"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to achieve in-game / in VI:MP?
+      placeholder: "e.g. Disable radial wheel, trigger eating animation with prop, open vanilla phone UIApp..."
+    validations:
+      required: true
+  - type: textarea
+    id: tested
+    attributes:
+      label: Hashes or approaches already tested
+      placeholder: "List any N_0x... hashes or INPUT_* controls you already tried."

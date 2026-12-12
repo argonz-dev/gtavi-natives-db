@@ -1,0 +1,927 @@
+{
+  "source": "Curated subset of GTA VI 1.0.2.1 catalog items and phone/consumable animations",
+  "items_count": 106,
+  "animations_count": 22,
+  "items": [
+    {
+      "category": "Medical & Buffs",
+      "name": "Adrenaline",
+      "desc": "Overpowers Health, Stamina, and Focus temporarily.",
+      "hash": "0x11b52f05",
+      "default_qty": 10
+    },
+    {
+      "category": "Medical & Buffs",
+      "name": "Ammo Pack",
+      "desc": "Refills all standard ammo types.",
+      "hash": "0xbfd0c5c4",
+      "default_qty": 10
+    },
+    {
+      "category": "Medical & Buffs",
+      "name": "Explosives Pack",
+      "desc": "Refills grenades and sticky bombs.",
+      "hash": "0x083e46a4",
+      "default_qty": 10
+    },
+    {
+      "category": "Medical & Buffs",
+      "name": "First Aid Kit",
+      "desc": "Restores health in the field.",
+      "hash": "0xd2801c3f",
+      "default_qty": 10
+    },
+    {
+      "category": "Medical & Buffs",
+      "name": "Pure Manifestick",
+      "desc": "Pure stimulant / focus buff stick.",
+      "hash": "0x38586be1",
+      "default_qty": 10
+    },
+    {
+      "category": "Medical & Buffs",
+      "name": "Trauma Kit",
+      "desc": "Heavy trauma recovery kit.",
+      "hash": "0x5d2bdb2e",
+      "default_qty": 10
+    },
+    {
+      "category": "Medical & Buffs",
+      "name": "Veterinary Pills",
+      "desc": "Veterinary pills.",
+      "hash": "0xa6d437af",
+      "default_qty": 10
+    },
+    {
+      "category": "Medical & Buffs",
+      "name": "Vitality Manifestick",
+      "desc": "Vitality stimulant / buff stick.",
+      "hash": "0x06210773",
+      "default_qty": 10
+    },
+    {
+      "category": "Drugs & Smokes",
+      "name": "CBD Soda",
+      "desc": "CBD-infused soda.",
+      "hash": "0x40e3c482",
+      "default_qty": 10
+    },
+    {
+      "category": "Drugs & Smokes",
+      "name": "Cigar",
+      "desc": "",
+      "hash": "0xb01c5ee2",
+      "default_qty": 10
+    },
+    {
+      "category": "Drugs & Smokes",
+      "name": "Cigarette",
+      "desc": "",
+      "hash": "0xffb8ad1b",
+      "default_qty": 10
+    },
+    {
+      "category": "Drugs & Smokes",
+      "name": "Cigarettes",
+      "desc": "",
+      "hash": "0x3c9c3511",
+      "default_qty": 10
+    },
+    {
+      "category": "Drugs & Smokes",
+      "name": "Coke Baggie",
+      "desc": "Consumable cocaine baggie.",
+      "hash": "0x86c4f67d",
+      "default_qty": 10
+    },
+    {
+      "category": "Drugs & Smokes",
+      "name": "Driip Vape",
+      "desc": "Driip brand vape.",
+      "hash": "0xdbeca8c0",
+      "default_qty": 10
+    },
+    {
+      "category": "Drugs & Smokes",
+      "name": "Joint",
+      "desc": "Consumable cannabis joint.",
+      "hash": "0xa1de5a95",
+      "default_qty": 10
+    },
+    {
+      "category": "Drugs & Smokes",
+      "name": "Macizo Cigar",
+      "desc": "",
+      "hash": "0x2c9435b6",
+      "default_qty": 10
+    },
+    {
+      "category": "Drugs & Smokes",
+      "name": "Vape",
+      "desc": "Consumable vape pen.",
+      "hash": "0xd8fffde9",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Angel-Os",
+      "desc": "",
+      "hash": "0x8c89f165",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Apple",
+      "desc": "",
+      "hash": "0xf7680b7a",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Bam's Buns",
+      "desc": "",
+      "hash": "0xef98fd0e",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Belial Hot Sauce",
+      "desc": "",
+      "hash": "0xa73aaf14",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Bocadillos Chips",
+      "desc": "",
+      "hash": "0x590ff684",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Candy Bar",
+      "desc": "",
+      "hash": "0xf196d11c",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Candybox Milk Chocolate",
+      "desc": "",
+      "hash": "0x016f1802",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Cheese Pasta",
+      "desc": "",
+      "hash": "0x084e4017",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Chips",
+      "desc": "",
+      "hash": "0xc62e4529",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Chocolate",
+      "desc": "",
+      "hash": "0xfc90afcd",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Empanada (#1)",
+      "desc": "",
+      "hash": "0x6dbaea0e",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Empanada (#2)",
+      "desc": "",
+      "hash": "0x835296dd",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Energy Bar (#1)",
+      "desc": "",
+      "hash": "0x71368dcf",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Energy Bar (#2)",
+      "desc": "",
+      "hash": "0x97f6c5f7",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Flaming O's Chili Chips",
+      "desc": "",
+      "hash": "0xc2af49a0",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Fruit",
+      "desc": "",
+      "hash": "0xaebd5b84",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Fuel Tank Protein Bar",
+      "desc": "",
+      "hash": "0x2beda44a",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Glazed Donut",
+      "desc": "",
+      "hash": "0xb8399391",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Granola Bar",
+      "desc": "",
+      "hash": "0x9acf60dc",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Hors d'Oeuvres",
+      "desc": "",
+      "hash": "0x9323dac4",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Hot Dog",
+      "desc": "",
+      "hash": "0x342c6fb4",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Mac and Cheese",
+      "desc": "",
+      "hash": "0x5cfd3336",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Maize Balls",
+      "desc": "",
+      "hash": "0xf3b3957b",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Meteorite Bar",
+      "desc": "",
+      "hash": "0x306775f6",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Muesli",
+      "desc": "",
+      "hash": "0x36e74621",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Pet Snack",
+      "desc": "",
+      "hash": "0xaaff362c",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Pet Snacks x10",
+      "desc": "",
+      "hash": "0x98c9086d",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Phat Chips",
+      "desc": "",
+      "hash": "0x1bfbee46",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Protein Bar",
+      "desc": "",
+      "hash": "0x469217fc",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Quads Chips",
+      "desc": "",
+      "hash": "0xe4679774",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Sandwich (#1)",
+      "desc": "",
+      "hash": "0x368f81f6",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Sandwich (#2)",
+      "desc": "",
+      "hash": "0xb34b51f9",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Throb Protein Bar",
+      "desc": "",
+      "hash": "0xfb46c2fd",
+      "default_qty": 10
+    },
+    {
+      "category": "Food & Snacks",
+      "name": "Zombix",
+      "desc": "",
+      "hash": "0x2d06662e",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Blitz Berry Smoothie",
+      "desc": "",
+      "hash": "0x24e8ffc5",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Blitz Green Smoothie",
+      "desc": "",
+      "hash": "0xb6332257",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Coffee (#1)",
+      "desc": "",
+      "hash": "0x08c43c79",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Coffee (#2)",
+      "desc": "",
+      "hash": "0x422829a1",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Coffee (#3)",
+      "desc": "",
+      "hash": "0x980a7e5e",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Coffee (#4)",
+      "desc": "",
+      "hash": "0xbdb678bc",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Coffee (#5)",
+      "desc": "",
+      "hash": "0xeb2f2d22",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Coffee (#6)",
+      "desc": "",
+      "hash": "0xf6f998e4",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Coffee Grounds",
+      "desc": "",
+      "hash": "0xd36b5c2b",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "eCola Soda",
+      "desc": "",
+      "hash": "0x74d97430",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Energy Drink",
+      "desc": "",
+      "hash": "0x8657f47f",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Fizzazz Soda",
+      "desc": "",
+      "hash": "0xaa685f49",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Mr Enigma Soda",
+      "desc": "",
+      "hash": "0x140fb29a",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Protein Shake (#1)",
+      "desc": "",
+      "hash": "0x24b65dfa",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Protein Shake (#2)",
+      "desc": "",
+      "hash": "0x559c7b9f",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Rain\u00e9 Water",
+      "desc": "",
+      "hash": "0x69bc5388",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Smoothie (#1)",
+      "desc": "",
+      "hash": "0x258b0101",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Smoothie (#2)",
+      "desc": "",
+      "hash": "0xa1874bb6",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Soda",
+      "desc": "",
+      "hash": "0x3324b79c",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Soda Bottle",
+      "desc": "",
+      "hash": "0xc16ec68a",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Sprunk Fuel Soda",
+      "desc": "",
+      "hash": "0xf1141769",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Sprunk Soda",
+      "desc": "",
+      "hash": "0x3f9c09b6",
+      "default_qty": 10
+    },
+    {
+      "category": "Drinks & Energy",
+      "name": "Water",
+      "desc": "",
+      "hash": "0x557e7e91",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Barracho 6-Pack",
+      "desc": "",
+      "hash": "0xe7db948f",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Barracho Beer",
+      "desc": "",
+      "hash": "0x9a004546",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Beer",
+      "desc": "",
+      "hash": "0x12d0b68b",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Champagne (#1)",
+      "desc": "",
+      "hash": "0x2f757aa2",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Champagne (#2)",
+      "desc": "",
+      "hash": "0x507f402d",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Dreich Pilsner",
+      "desc": "",
+      "hash": "0xa3e67035",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "La Nuit \u00c9toil\u00e9e Champagne",
+      "desc": "",
+      "hash": "0xdd0ac33a",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Lavazas 6-Pack",
+      "desc": "",
+      "hash": "0x1b91fbfb",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Lavazas Beer",
+      "desc": "",
+      "hash": "0xa8b4c17a",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Logger 6-Pack",
+      "desc": "",
+      "hash": "0xaef4a2d2",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Logger Beer",
+      "desc": "",
+      "hash": "0x1b00d542",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Macbeth Whiskey",
+      "desc": "",
+      "hash": "0x2a91a3b2",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Patriot 6-Pack",
+      "desc": "",
+      "hash": "0x0c6e5db4",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Patriot Beer",
+      "desc": "",
+      "hash": "0x367de062",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Pindayho 6-Pack",
+      "desc": "",
+      "hash": "0x5377ebc6",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Pindayho Beer",
+      "desc": "",
+      "hash": "0x644970a6",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Pi\u00dfwasser 6-Pack",
+      "desc": "",
+      "hash": "0xa97b9828",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Pi\u00dfwasser Can",
+      "desc": "",
+      "hash": "0x6ce9804c",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Pi\u00dfwasser Pilsner",
+      "desc": "",
+      "hash": "0xf6267653",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Red: Crimson Harlot",
+      "desc": "",
+      "hash": "0x2e232a99",
+      "default_qty": 10
+    },
+    {
+      "category": "Alcohol",
+      "name": "Stronzo Beer",
+      "desc": "",
+      "hash": "0xbd76596e",
+      "default_qty": 10
+    },
+    {
+      "category": "Valuables & Tech",
+      "name": "Blackmail Data",
+      "desc": "",
+      "hash": "0x2f8097e5",
+      "default_qty": 1
+    },
+    {
+      "category": "Valuables & Tech",
+      "name": "Cell Phone",
+      "desc": "",
+      "hash": "0x6fd2d455",
+      "default_qty": 1
+    },
+    {
+      "category": "Valuables & Tech",
+      "name": "Credit Card",
+      "desc": "",
+      "hash": "0x8db5310b",
+      "default_qty": 1
+    },
+    {
+      "category": "Valuables & Tech",
+      "name": "Data",
+      "desc": "",
+      "hash": "0x7572a56f",
+      "default_qty": 1
+    },
+    {
+      "category": "Valuables & Tech",
+      "name": "Diamond Chain",
+      "desc": "",
+      "hash": "0x42356b56",
+      "default_qty": 1
+    },
+    {
+      "category": "Valuables & Tech",
+      "name": "Financial Data",
+      "desc": "",
+      "hash": "0x84443a8f",
+      "default_qty": 1
+    },
+    {
+      "category": "Valuables & Tech",
+      "name": "Gems",
+      "desc": "",
+      "hash": "0xb705af17",
+      "default_qty": 1
+    },
+    {
+      "category": "Valuables & Tech",
+      "name": "Personal Data",
+      "desc": "",
+      "hash": "0x11b6ea1e",
+      "default_qty": 1
+    },
+    {
+      "category": "Valuables & Tech",
+      "name": "Smart Phone",
+      "desc": "",
+      "hash": "0x84648fa4",
+      "default_qty": 1
+    },
+    {
+      "category": "Valuables & Tech",
+      "name": "Treasure Set Lost Incan Gold",
+      "desc": "",
+      "hash": "0xb1bb2c33",
+      "default_qty": 1
+    },
+    {
+      "category": "Valuables & Tech",
+      "name": "VIP Data",
+      "desc": "",
+      "hash": "0x8c3a2101",
+      "default_qty": 1
+    }
+  ],
+  "animations": [
+    {
+      "category": "Dances",
+      "name": "Latin Dance (Drink in Hand)",
+      "dict_hash": "0x26c1738c",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": true
+    },
+    {
+      "category": "Emotes & Gestures",
+      "name": "Cheer With Drink",
+      "dict_hash": "0x11861400",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": true
+    },
+    {
+      "category": "Emotes & Gestures",
+      "name": "Exhausted / Out of Breath",
+      "dict_hash": "0x900907e7",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": false
+    },
+    {
+      "category": "Emotes & Gestures",
+      "name": "Callout Wave Gesture",
+      "dict_hash": "0xe29025e8",
+      "clip_hash": "0xad4ec382",
+      "looped": false,
+      "upper_body": true
+    },
+    {
+      "category": "Smoke & Drink",
+      "name": "Standing Drink (Male)",
+      "dict_hash": "0xa44b1dd5",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": true
+    },
+    {
+      "category": "Smoke & Drink",
+      "name": "Standing Drink (Female)",
+      "dict_hash": "0xba187853",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": true
+    },
+    {
+      "category": "Smoke & Drink",
+      "name": "Standing Drunk Drink",
+      "dict_hash": "0x7377cb86",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": true
+    },
+    {
+      "category": "Smoke & Drink",
+      "name": "Smoking Cigarette (Lean Male)",
+      "dict_hash": "0x748b7d34",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": false
+    },
+    {
+      "category": "Smoke & Drink",
+      "name": "Smoking Cigarette (Lean Female)",
+      "dict_hash": "0x9ddafc6a",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": false
+    },
+    {
+      "category": "Smoke & Drink",
+      "name": "Smoke Puff (Item Interaction)",
+      "dict_hash": "0x7bf23e59",
+      "clip_hash": "0x44e21c90",
+      "looped": true,
+      "upper_body": true
+    },
+    {
+      "category": "Smoke & Drink",
+      "name": "Bottle Chug (Item Interaction)",
+      "dict_hash": "0x16343c7b",
+      "clip_hash": "0x48c33a06",
+      "looped": true,
+      "upper_body": false
+    },
+    {
+      "category": "Smoke & Drink",
+      "name": "Roll Cigarette / Joint (Seated)",
+      "dict_hash": "0x0d6792b0",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": false
+    },
+    {
+      "category": "Smoke & Drink",
+      "name": "Eating Handheld Food",
+      "dict_hash": "0x01333160",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": false
+    },
+    {
+      "category": "Smoke & Drink",
+      "name": "BBQ Grilling Burgers",
+      "dict_hash": "0xe686a6d7",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": false
+    },
+    {
+      "category": "Phone & Camera",
+      "name": "Standing Selfie (Female)",
+      "dict_hash": "0x5dfa8ec9",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": true
+    },
+    {
+      "category": "Phone & Camera",
+      "name": "Standing Selfie (Male)",
+      "dict_hash": "0xe7939944",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": true
+    },
+    {
+      "category": "Phone & Camera",
+      "name": "Kneeling Selfie",
+      "dict_hash": "0xbacc2a52",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": true
+    },
+    {
+      "category": "Phone & Camera",
+      "name": "Texting on Phone (Male)",
+      "dict_hash": "0xad034d09",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": true
+    },
+    {
+      "category": "Phone & Camera",
+      "name": "Texting on Phone (Female)",
+      "dict_hash": "0xdd4fce64",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": true
+    },
+    {
+      "category": "Phone & Camera",
+      "name": "Take Photo (Camera)",
+      "dict_hash": "0xf3730cc8",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": false
+    },
+    {
+      "category": "Phone & Camera",
+      "name": "Binoculars Lookout",
+      "dict_hash": "0x5d2e94e4",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": false
+    },
+    {
+      "category": "Sit, Lean & Lounge",
+      "name": "Lean on Wall (Phone)",
+      "dict_hash": "0xd1fedc36",
+      "clip_hash": "0xe58ba1fc",
+      "looped": true,
+      "upper_body": true
+    }
+  ]
+}

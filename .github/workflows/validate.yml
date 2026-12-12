@@ -1,0 +1,22 @@
+name: Validate Native Database
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate JSON schemas and hashes
+        run: python scripts/validate.py
+      - name: Verify generated docs are up to date
+        run: |
+          python scripts/build_docs.py
+          git diff --exit-code docs/
