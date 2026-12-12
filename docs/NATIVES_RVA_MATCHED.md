@@ -40,7 +40,7 @@ Total natives whose wrapper directly calls or jumps to a known engine function R
 | `0xE4281958371DFEEC` | `INVENTORY_GET_VEHICLE_INVENTORY_ID` | `N_0xe4281958371dfeec` | `e` | `0x03E8A330` | `0x020A0D30` | `inv_get_id_from_vehicle` |
 | `0xE31904351FEC1B2A` | `INVENTORY_GET_CHARACTER_INVENTORY_ID` | `N_0xe31904351fec1b2a` | `h` | `0x03E8A510` | `0x03EA7E60` | `inv_get_char_inv_id` |
 | `0x4097FE9742C2CC15` | `PinInteriorInMemory` | `PinInteriorInMemory` | `i` | `0x03E8E980` | `0x03E9A260` | `pin_interior_in_memory_inner` |
-| `0xD91AA37E72B91618` | `REMOVE_SHOP_ITEM_BY_CAT` | `N_0xd91aa37e72b91618` | `ei` | `0x03E8F1D0` | `0x03E99E20` | `remove_shop_item_by_cat` |
+| `0xD91AA37E72B91618` | `REMOVE_SHOP_ITEM_FROM_PED_BY_CATEGORY` | `N_0xd91aa37e72b91618` | `ei` | `0x03E8F1D0` | `0x03E99E20` | `remove_shop_item_by_cat` |
 | `0xA0E940A3A429E98C` | `RetainEntityInInterior` | `RetainEntityInInterior` | `ei` | `0x03E8FD40` | `0x03E96F70` | `retain_entity_in_interior_inner` |
 | `0x76DA47ADCB9CF589` | `SetEveryoneIgnorePlayer` | `SetEveryoneIgnorePlayer` | `eb` | `0x03E90490` | `0x03E96610` | `set_everyone_ignore_ped` |
 | `0xFC2FB742A0E6A6F3` | `SET_EXPLOSIVE_AMMO_CHEAT_INNER` | `N_0xfc2fb742a0e6a6f3` | `ib` | `0x03E90510` | `0x03E96530` | `set_explosive_ammo_cheat_inner` |
@@ -160,7 +160,7 @@ Total natives whose wrapper directly calls or jumps to a known engine function R
 | `0x40522ACF0F6C96B9` | `SET_DISABLE_VEH_KEYLESS_GLOBAL` | `N_0x40522acf0f6c96b9` | `b` | `0x04A90250` | `0x04AA1740` | `set_disable_veh_keyless_global` |
 | `0x6B5AE56CDDA2D72A` | `VEH_SET_MIN_PETROL_LEVEL_FRAC` | `N_0x6b5ae56cdda2d72a` | `ef` | `0x04A905B0` | `0x04AA1320` | `veh_set_min_petrol_level_frac` |
 | `0x17DF6BE4854EEE0A` | `SetVehicleActAsIfHighSpeedForFragSmashing` | `SetVehicleActAsIfHighSpeedForFragSmashing` | `eb` | `0x04A91A80` | `0x04A9F6D0` | `veh_set_engine_bit_228` |
-| `0x09BC1070B32D8BD9` | `VEH_SET_HEADLIGHTS_NATIVE` | `N_0x09bc1070b32d8bd9` | `eb` | `0x04A926F0` | `0x04A9E550` | `veh_set_headlights_native` |
+| `0x09BC1070B32D8BD9` | `SET_VEHICLE_HEADLIGHTS` | `N_0x09bc1070b32d8bd9` | `eb` | `0x04A926F0` | `0x04A9E550` | `veh_set_headlights_native` |
 | `0xF1A556FF345A1F7A` | `VEH_SET_HIGHBEAMS_NATIVE` | `N_0xf1a556ff345a1f7a` | `eb` | `0x04A92750` | `0x04A9E4E0` | `veh_set_highbeams_native` |
 | `0x10BB3CFC3250A9D5` | `VEH_SET_NEON_CHANNELS` | `N_0x10bb3cfc3250a9d5` | `ebbbb` | `0x04A927B0` | `0x04A9E430` | `veh_set_neon_channels` |
 | `0x039B66B0C22181AA` | `VEH_SET_DOOR_CONTROL` | `N_0x039b66b0c22181aa` | `eib` | `0x04A92DC0` | `0x04A9DC10` | `veh_set_door_control` |

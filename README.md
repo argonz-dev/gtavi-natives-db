@@ -6,11 +6,11 @@ Collaborative open database of **GTA VI (Build `1.0.2.1`)** script natives, `.te
 
 | Confidence Tier | Count | Notes |
 | :--- | ---: | :--- |
-| `named_upstream` | 2,040 | Upstream named natives in VI:MP (`v0.2.6`) native table |
-| `verified_static` | 116 | Newly resolved via PE64 static call-graph & engine RVA cross-referencing |
+| `named_upstream` | 2,037 | Upstream named natives in VI:MP (`v0.2.6`) native table |
+| `verified_static` | 134 | Newly resolved via PE64 static call-graph & engine RVA cross-referencing |
 | `candidate` | 6 | Strong alphabetical/helper-call matches pending runtime confirmation |
 | `verified_runtime` | 0 | Verified in-game via Lua / C++ runtime tests |
-| `unnamed` | 4,670 | Remaining `N_0x...` hashes (`4,661` already have `.text` `wrapper_rva` & `impl_rva`) |
+| `unnamed` | 4,655 | Remaining `N_0x...` hashes (`4,646` already have `.text` `wrapper_rva` & `impl_rva`) |
 | **Total Indexed** | **6,832** | Complete native index + binary metadata |
 
 Plus:
@@ -22,11 +22,12 @@ Plus:
 | Path | Description |
 | :--- | :--- |
 | [`data/natives.json`](data/natives.json) | Complete machine-readable database (`6,832` natives, sigs, wrapper RVAs, impl RVAs, confidence) |
-| [`data/discovered.json`](data/discovered.json) | Curated static-binary discoveries (`34` highlights) with evidence and VI:MP Lua snippets |
+| [`data/discovered.json`](data/discovered.json) | Curated static-binary discoveries (`57` highlights) with evidence and VI:MP Lua snippets |
 | [`data/controls.json`](data/controls.json) | Verified `.rdata` `INPUT_*` control hashes anchored around `INPUT_PHONE` |
 | [`data/items_and_anims.json`](data/items_and_anims.json) | Curated Food, Drink, Alcohol, Medical, Smokes, Tech/Phone items and animations |
+| [`docs/CHAR_SELECTOR_RP.md`](docs/CHAR_SELECTOR_RP.md) | Character Selector (Ped + MetaPed Wardrobe + Camera) & Core RP Natives (Police, EMS, Vehicle, Blips) |
 | [`docs/RESEARCH_HIGHLIGHTS.md`](docs/RESEARCH_HIGHLIGHTS.md) | Deep-dive static analysis: Radial Wheel Disable, Food/Object Spawning, Vanilla Phone / UIApps |
-| [`docs/NATIVES_NAMED.md`](docs/NATIVES_NAMED.md) | Auto-generated table of all named & discovered natives (`2,162` entries) |
+| [`docs/NATIVES_NAMED.md`](docs/NATIVES_NAMED.md) | Auto-generated table of all named & discovered natives (`2,177` entries) |
 | [`docs/NATIVES_RVA_MATCHED.md`](docs/NATIVES_RVA_MATCHED.md) | `213` natives linked directly to engine function RVAs |
 | [`docs/CONTROLS.md`](docs/CONTROLS.md) | Verified `INPUT_*` control hashes by category |
 | [`docs/NATIVES_UNNAMED_STATS.md`](docs/NATIVES_UNNAMED_STATS.md) | Progress breakdown & unnamed pool summary |
@@ -53,7 +54,7 @@ local launched = Citizen.InvokeNative(0xC05AC6E32BFBAC7F, 0x515F8E76)
 
 ## Contributing
 
-Help name the remaining **4,670** unnamed `N_0x...` natives! Every unnamed entry in [`data/natives.json`](data/natives.json) already includes its `.text` `wrapper_rva` and `impl_rva` so you can jump straight to the handler in Ghidra/IDA/Binary Ninja.
+Help name the remaining **4,655** unnamed `N_0x...` natives! Every unnamed entry in [`data/natives.json`](data/natives.json) already includes its `.text` `wrapper_rva` and `impl_rva` so you can jump straight to the handler in Ghidra/IDA/Binary Ninja.
 
 - **Via GitHub Issue (no Git needed):** Use [Submit Discovered Native](.github/ISSUE_TEMPLATE/submit-native.yml) or [Request Native / Hash Research](.github/ISSUE_TEMPLATE/request-native.yml).
 - **Via Pull Request:** Read [`CONTRIBUTING.md`](CONTRIBUTING.md), update `data/discovered.json` & `data/natives.json`, regenerate docs with `python scripts/build_docs.py`, and pass `python scripts/validate.py`.

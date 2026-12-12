@@ -1130,16 +1130,16 @@
   {
     "hash": "0x03660B6150CC4169",
     "vimp_name": "N_0x03660b6150cc4169",
-    "name": "N_0x03660b6150cc4169",
+    "name": "STREAM_AND_APPLY_METAPED_OUTFIT",
     "ret": "b",
     "sig": "ebbib",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x04BFA170",
     "wrapper_size": 112,
     "impl_rva": "0x04BFB8E0",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Streams and equips a MetaPed outfit preset on ped."
   },
   {
     "hash": "0x0368842118780FA2",
@@ -3060,16 +3060,16 @@
   {
     "hash": "0x07C52E35B40B2BFB",
     "vimp_name": "N_0x07c52e35b40b2bfb",
-    "name": "N_0x07c52e35b40b2bfb",
+    "name": "SET_PED_HEALTH_THRESHOLD",
     "ret": "-",
     "sig": "eib",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "rp_essentials",
     "wrapper_rva": "0x04BD91E0",
     "wrapper_size": 124,
     "impl_rva": "0x04BE0F90",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Sets minimum health clamp threshold on ped health component (pairs with SET_PED_HEALTH_CANNOT_DIE)."
   },
   {
     "hash": "0x07D64BA4BED55C55",
@@ -3462,14 +3462,14 @@
     "ret": "b",
     "sig": "ib",
     "confidence": "verified_static",
-    "category": "rva_matched",
+    "category": "rp_essentials",
     "wrapper_rva": "0x044C3790",
     "wrapper_size": 89,
     "impl_rva": "0x044EDD50",
     "rva_matches": [
       "set_objective_blip_active"
     ],
-    "notes": "Matched engine RVA target(s): set_objective_blip_active"
+    "notes": "Marks a job/mission blip as active GPS objective route."
   },
   {
     "hash": "0x08DEC77710F86AAA",
@@ -3812,18 +3812,18 @@
   {
     "hash": "0x09BC1070B32D8BD9",
     "vimp_name": "N_0x09bc1070b32d8bd9",
-    "name": "VEH_SET_HEADLIGHTS_NATIVE",
+    "name": "SET_VEHICLE_HEADLIGHTS",
     "ret": "-",
     "sig": "eb",
     "confidence": "verified_static",
-    "category": "rva_matched",
+    "category": "rp_essentials",
     "wrapper_rva": "0x04A926F0",
     "wrapper_size": 90,
     "impl_rva": "0x04A9E550",
     "rva_matches": [
       "veh_set_headlights_native"
     ],
-    "notes": "Matched engine RVA target(s): veh_set_headlights_native"
+    "notes": "Toggles vehicle headlights state."
   },
   {
     "hash": "0x09CB540F1897814D",
@@ -5232,16 +5232,16 @@
   {
     "hash": "0x0D705C30D6E46F42",
     "vimp_name": "N_0x0d705c30d6e46f42",
-    "name": "N_0x0d705c30d6e46f42",
+    "name": "METAPED_SET_HANDLE_LOD_MASK",
     "ret": "a",
     "sig": "eiai",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x03E8F640",
     "wrapper_size": 101,
     "impl_rva": "0x03E986C0",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Updates LOD mask / handle info for a ped MetaPed item."
   },
   {
     "hash": "0x0D73985FAA33551B",
@@ -6792,16 +6792,16 @@
   {
     "hash": "0x115D54F1C14FDA93",
     "vimp_name": "N_0x115d54f1c14fda93",
-    "name": "N_0x115d54f1c14fda93",
+    "name": "REMOVE_ALL_METAPED_CATEGORIES",
     "ret": "b",
     "sig": "e",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x03E8F280",
     "wrapper_size": 93,
     "impl_rva": "0x03E99DA0",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Clears/resets MetaPed wearable categories on ped before applying a fresh outfit preset."
   },
   {
     "hash": "0x116EA2F58A73CB9F",
@@ -8216,16 +8216,16 @@
   {
     "hash": "0x148D253A58F70D6A",
     "vimp_name": "N_0x148d253a58f70d6a",
-    "name": "N_0x148d253a58f70d6a",
+    "name": "SET_VEHICLE_DOOR_SHUT",
     "ret": "-",
     "sig": "eib",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "rp_essentials",
     "wrapper_rva": "0x04A92CE0",
     "wrapper_size": 94,
     "impl_rva": "0x04A9DE30",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Closes a specific vehicle door index (useful for trunk/hood RP commands)."
   },
   {
     "hash": "0x1490BD4CB4A1F498",
@@ -14864,16 +14864,16 @@
   {
     "hash": "0x273014C35F437051",
     "vimp_name": "IsPedReadyToRender",
-    "name": "IsPedReadyToRender",
+    "name": "IS_PED_READY_TO_RENDER",
     "ret": "b",
     "sig": "e",
-    "confidence": "named_upstream",
-    "category": "upstream_named",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x04BD14F0",
     "wrapper_size": 93,
     "impl_rva": "0x04BE7270",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Returns true once ped MetaPed clothing/textures finish streaming for character selector camera fade-in."
   },
   {
     "hash": "0x27306B56B7FA2D4E",
@@ -19550,16 +19550,16 @@
   {
     "hash": "0x33E80177B03DA5B6",
     "vimp_name": "N_0x33e80177b03da5b6",
-    "name": "N_0x33e80177b03da5b6",
+    "name": "APPLY_SHOP_ITEM_TO_PED",
     "ret": "b",
     "sig": "eaib",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x03E82A30",
     "wrapper_size": 119,
     "impl_rva": "0x03EB8F90",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Applies a streamed MetaPed clothing/wardrobe item handle to a ped. Exact 2nd arg ('a') 12-byte/handle struct layout requires runtime check."
   },
   {
     "hash": "0x33F3AD9A608AC56E",
@@ -21400,16 +21400,16 @@
   {
     "hash": "0x3917CCB414B4228D",
     "vimp_name": "N_0x3917ccb414b4228d",
-    "name": "N_0x3917ccb414b4228d",
+    "name": "REQUEST_METAPED_ITEM_HANDLE_VAR",
     "ret": "a",
     "sig": "iiibai",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x03E8F500",
     "wrapper_size": 112,
     "impl_rva": "0x03E99700",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Builds and streams a MetaPed item handle using explicit metaped type/gender and variation parameters."
   },
   {
     "hash": "0x391D6299CE2E948B",
@@ -21850,16 +21850,16 @@
   {
     "hash": "0x3A50383585BB93AA",
     "vimp_name": "N_0x3a50383585bb93aa",
-    "name": "N_0x3a50383585bb93aa",
+    "name": "PED_REPLENISH_ARMOR",
     "ret": "-",
     "sig": "ei",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "rp_essentials",
     "wrapper_rva": "0x04BD7960",
     "wrapper_size": 113,
     "impl_rva": "0x04BE2560",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Sets or replenishes ped armor value (vests / police loadout items)."
   },
   {
     "hash": "0x3A50DE2EA1CAA9DD",
@@ -23450,16 +23450,16 @@
   {
     "hash": "0x3E3C457F9E0D201B",
     "vimp_name": "N_0x3e3c457f9e0d201b",
-    "name": "N_0x3e3c457f9e0d201b",
+    "name": "METAPED_COMPOSER_ADD_ITEM_EX",
     "ret": "b",
     "sig": "iia",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x03E82870",
     "wrapper_size": 89,
     "impl_rva": "0x03EB94C0",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Extended MetaPed composer item addition with extra category/slot integer."
   },
   {
     "hash": "0x3E488E76D2A7A0E1",
@@ -42046,16 +42046,16 @@
   {
     "hash": "0x702229C7017811F7",
     "vimp_name": "N_0x702229c7017811f7",
-    "name": "N_0x702229c7017811f7",
+    "name": "METAPED_COMPOSER_ADD_ITEM",
     "ret": "b",
     "sig": "ia",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x03E82810",
     "wrapper_size": 86,
     "impl_rva": "0x03EB9560",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Adds a clothing/component item to a MetaPed composer context."
   },
   {
     "hash": "0x7030AF245D52AA90",
@@ -49326,16 +49326,16 @@
   {
     "hash": "0x84FAC91ED5FE7B56",
     "vimp_name": "ViCreatePedAsync",
-    "name": "ViCreatePedAsync",
+    "name": "CREATE_PED",
     "ret": "a",
     "sig": "avfbbbaaibei",
-    "confidence": "named_upstream",
-    "category": "upstream_named",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x04BC8CF0",
     "wrapper_size": 200,
     "impl_rva": "0x04BEDAB0",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Spawns a preview/NPC ped in the world for character lineup selection after RequestModel + HasModelLoaded."
   },
   {
     "hash": "0x8508E2CB3193B91F",
@@ -51008,16 +51008,16 @@
   {
     "hash": "0x895CEAF912BFC7FF",
     "vimp_name": "SetPlayerModel",
-    "name": "SetPlayerModel",
+    "name": "SET_PLAYER_MODEL",
     "ret": "-",
     "sig": "ihb",
-    "confidence": "named_upstream",
-    "category": "upstream_named",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x044FCDC0",
     "wrapper_size": 84,
     "impl_rva": "0x0451BDA0",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Switches the local player ped model after RequestModel(modelHash) and HasModelLoaded(modelHash)."
   },
   {
     "hash": "0x895D8AE7D61C50ED",
@@ -58776,16 +58776,16 @@
   {
     "hash": "0x9E4F889A82485E21",
     "vimp_name": "N_0x9e4f889a82485e21",
-    "name": "N_0x9e4f889a82485e21",
+    "name": "REQUEST_METAPED_HANDLE_STREAM",
     "ret": "a",
     "sig": "iai",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x03E8F720",
     "wrapper_size": 87,
     "impl_rva": "0x03E97600",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Requests streaming for a MetaPed catalog handle."
   },
   {
     "hash": "0x9E6374B199417259",
@@ -63136,16 +63136,16 @@
   {
     "hash": "0xAAB1DA038E5C18C0",
     "vimp_name": "N_0xaab1da038e5c18c0",
-    "name": "N_0xaab1da038e5c18c0",
+    "name": "REQUEST_METAPED_ITEM_HANDLE_FOR_PED",
     "ret": "a",
     "sig": "eiiai",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x03E8F570",
     "wrapper_size": 110,
     "impl_rva": "0x03E98F10",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Builds a 12-byte MetaPed item handle for ped + itemHash + variation and requests streaming."
   },
   {
     "hash": "0xAAB2F810D2AA2CDC",
@@ -63550,14 +63550,14 @@
     "ret": "i",
     "sig": "a",
     "confidence": "verified_static",
-    "category": "rva_matched",
+    "category": "rp_essentials",
     "wrapper_rva": "0x03E85DA0",
     "wrapper_size": 82,
     "impl_rva": "0x03EB1550",
     "rva_matches": [
       "get_blip_from_entity"
     ],
-    "notes": "Matched engine RVA target(s): get_blip_from_entity"
+    "notes": "Gets the radar blip handle attached to an entity/player."
   },
   {
     "hash": "0xABC5EDE96572F653",
@@ -63758,16 +63758,16 @@
   {
     "hash": "0xAC4EF8F92E5C040C",
     "vimp_name": "N_0xac4ef8f92e5c040c",
-    "name": "N_0xac4ef8f92e5c040c",
+    "name": "REQUEST_METAPED_HANDLE_STREAM_EX",
     "ret": "a",
     "sig": "iibai",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x03E8F6B0",
     "wrapper_size": 103,
     "impl_rva": "0x03E97F80",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Requests streaming for a MetaPed item handle."
   },
   {
     "hash": "0xAC5A626F2003C20A",
@@ -74332,16 +74332,16 @@
   {
     "hash": "0xC66E5C39D8F38065",
     "vimp_name": "N_0xc66e5c39d8f38065",
-    "name": "N_0xc66e5c39d8f38065",
+    "name": "CREATE_PED_DIRECT_WRAP",
     "ret": "a",
     "sig": "eiibbbai",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x04BF31A0",
     "wrapper_size": 150,
     "impl_rva": "0x04C0C590",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Ped spawning / cloning variant calling create_ped_direct directly."
   },
   {
     "hash": "0xC678A20EF67E4205",
@@ -81664,18 +81664,18 @@
   {
     "hash": "0xD91AA37E72B91618",
     "vimp_name": "N_0xd91aa37e72b91618",
-    "name": "REMOVE_SHOP_ITEM_BY_CAT",
+    "name": "REMOVE_SHOP_ITEM_FROM_PED_BY_CATEGORY",
     "ret": "-",
     "sig": "ei",
     "confidence": "verified_static",
-    "category": "rva_matched",
+    "category": "char_selector_wardrobe",
     "wrapper_rva": "0x03E8F1D0",
     "wrapper_size": 86,
     "impl_rva": "0x03E99E20",
     "rva_matches": [
       "remove_shop_item_by_cat"
     ],
-    "notes": "Matched engine RVA target(s): remove_shop_item_by_cat"
+    "notes": "Removes equipped MetaPed clothing/item matching cat_hash on ped (used to strip shirts/shoes/hats individually)."
   },
   {
     "hash": "0xD91F18C8268DCF73",
@@ -84362,16 +84362,16 @@
   {
     "hash": "0xE18B647351886512",
     "vimp_name": "N_0xe18b647351886512",
-    "name": "N_0xe18b647351886512",
+    "name": "CAM_SET_WORLD_HEADING_AND_PITCH",
     "ret": "-",
     "sig": "fffb",
-    "confidence": "unnamed",
-    "category": "unnamed",
+    "confidence": "verified_static",
+    "category": "rp_essentials",
     "wrapper_rva": "0x03CCDB70",
     "wrapper_size": 92,
     "impl_rva": "0x03CEABF0",
     "rva_matches": [],
-    "notes": ""
+    "notes": "Sets gameplay camera world heading and pitch (useful when returning from character selector camera)."
   },
   {
     "hash": "0xE18BBEDBDDCB13CC",
@@ -87770,14 +87770,14 @@
     "ret": "-",
     "sig": "eib",
     "confidence": "verified_static",
-    "category": "rva_matched",
+    "category": "rp_essentials",
     "wrapper_rva": "0x04BD9260",
     "wrapper_size": 124,
     "impl_rva": "0x04BE0ED0",
     "rva_matches": [
       "set_ped_health_cannot_die"
     ],
-    "notes": "Matched engine RVA target(s): set_ped_health_cannot_die"
+    "notes": "Prevents ped from dying outright when health reaches threshold \u2014 ideal for RP EMS downed/bleedout systems."
   },
   {
     "hash": "0xEA900015AEBAFFA7",

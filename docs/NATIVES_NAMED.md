@@ -1,10 +1,11 @@
 # Named & Discovered GTA VI Natives (Build 1.0.2.1)
 
-Total entries in this index: **2162** (out of **6832** total natives).
+Total entries in this index: **2177** (out of **6832** total natives).
 
 | Hash | Name | VI:MP Name | Ret | Sig | Wrapper RVA | Confidence | Notes |
 | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :--- |
 | `0xF3043095112DFF9F` | `ADD_PED_TO_PLAYER_GROUP` | `N_0xf3043095112dff9f` | `-` | `eebb` | `0x04BD3DE0` | `verified_static` | Matched engine RVA target(s): add_ped_to_player_group |
+| `0x33E80177B03DA5B6` | `APPLY_SHOP_ITEM_TO_PED` | `N_0x33e80177b03da5b6` | `b` | `eaib` | `0x03E82A30` | `verified_static` | Applies a streamed MetaPed clothing/wardrobe item handle to a ped. Exact 2nd arg ('a') 12-byte/handle struct layout requires runtime check. |
 | `0xF8D9720AB9633C40` | `APPLY_VEH_MOD_ITEM_BY_HASH` | `N_0xf8d9720ab9633c40` | `-` | `ei` | `0x04A7E390` | `verified_static` | Matched engine RVA target(s): apply_veh_mod_item_by_hash |
 | `0x2BFDD4D201674F42` | `AUDIO_IS_AMBIENT_SPEECH_PLAYING` | `N_0x2bfdd4d201674f42` | `b` | `e` | `0x03CD4730` | `verified_static` | Matched engine RVA target(s): audio_is_ambient_speech_playing |
 | `0x8CC3E571D2F493D1` | `AUDIO_PLAY_SOUND_HASH_ON_PED` | `N_0x8cc3e571d2f493d1` | `-` | `ei` | `0x03CD7B40` | `verified_static` | Matched engine RVA target(s): audio_play_sound_hash_on_ped |
@@ -93,12 +94,15 @@ Total entries in this index: **2162** (out of **6832** total natives).
 | `0x209EC5DE7DC4084E` | `BusyspinnerIsOn` | `BusyspinnerIsOn` | `b` | `` | `0x044C0070` | `named_upstream` |  |
 | `0xF157B2F9A70BBE46` | `BusyspinnerOff` | `BusyspinnerOff` | `-` | `` | `0x044BCCC0` | `named_upstream` |  |
 | `0x33BAC61B8087328A` | `BusyspinnerSetText` | `BusyspinnerSetText` | `-` | `a` | `0x044BCD00` | `named_upstream` |  |
+| `0xE18B647351886512` | `CAM_SET_WORLD_HEADING_AND_PITCH` | `N_0xe18b647351886512` | `-` | `fffb` | `0x03CCDB70` | `verified_static` | Sets gameplay camera world heading and pitch (useful when returning from character selector camera). |
 | `0x09D93418D2E643B2` | `CAN_START_ITEM_INTERACTION` | `CanStartItemInteraction` | `b` | `ea` | `0x044BCD60` | `verified_static` | Checks whether ped can start an RDR2-style item interaction using an item-interaction descriptor struct ('a'). |
 | `0xE4F44DDCE5829C34` | `CLEAR_PED_SECONDARY_TASK` | `N_0xe4f44ddce5829c34` | `-` | `e` | `0x044BD470` | `verified_static` | Matched engine RVA target(s): clear_ped_secondary_task |
 | `0xA3AE83F2BD1CAD11` | `CLEAR_PED_TASKS` | `N_0xa3ae83f2bd1cad11` | `-` | `e` | `0x044BD400` | `verified_static` | Matched engine RVA target(s): clear_ped_tasks |
 | `0xDCF3A5ED52848F08` | `CLOSE_ALL_UIAPPS` | `CloseAllUiapps` | `b` | `` | `0x044BC860` | `verified_static` | Closes active UIApps. |
 | `0xB5D931480F975EE7` | `CREATE_OBJECT` | `ViCreateObjectAsync` | `a` | `avbbabbiai` | `0x04C129C0` | `verified_static` | In VI:MP this is exposed as ViCreateObjectAsync, which is actually the engine's create_object wrapper. |
 | `0x62D7F2A8EC299D67` | `CREATE_OBJECT_NO_OFFSET` | `N_0x62d7f2a8ec299d67` | `a` | `avbbabiai` | `0x04C12A70` | `verified_static` | Creates an object at exact coordinates without ground/bounding offset adjustment. |
+| `0x84FAC91ED5FE7B56` | `CREATE_PED` | `ViCreatePedAsync` | `a` | `avfbbbaaibei` | `0x04BC8CF0` | `verified_static` | Spawns a preview/NPC ped in the world for character lineup selection after RequestModel + HasModelLoaded. |
+| `0xC66E5C39D8F38065` | `CREATE_PED_DIRECT_WRAP` | `N_0xc66e5c39d8f38065` | `a` | `eiibbbai` | `0x04BF31A0` | `verified_static` | Ped spawning / cloning variant calling create_ped_direct directly. |
 | `0xC22A05A7045F73AF` | `CREATE_PICKUP` | `CreatePickup` | `e` | `hvhibhifei` | `0x04C12CA0` | `verified_static` | Spawns a world pickup entity. |
 | `0x5C4FE9FEF1561534` | `CanPedHearTargetPed` | `CanPedHearTargetPed` | `b` | `ee` | `0x04BC7150` | `named_upstream` |  |
 | `0x9EF2F8DE152BD21C` | `CanPedInCombatSeeTarget` | `CanPedInCombatSeeTarget` | `b` | `ee` | `0x04BC71C0` | `named_upstream` |  |
@@ -301,7 +305,7 @@ Total entries in this index: **2162** (out of **6832** total natives).
 | `0x88668B8DF3523C56` | `ForceSpawnPerschar` | `ForceSpawnPerschar` | `e` | `e` | `0x04BCA310` | `named_upstream` |  |
 | `0xC690FFD52BAAB827` | `FreeMemoryForHighQualityPhoto` | `FreeMemoryForHighQualityPhoto` | `-` | `` | `0x03C08970` | `named_upstream` |  |
 | `0x294E68AB82610485` | `FreezeEntityPosition` | `FreezeEntityPosition` | `-` | `eb` | `0x03C08A00` | `named_upstream` |  |
-| `0xABBC7BD3B2060572` | `GET_BLIP_FROM_ENTITY` | `N_0xabbc7bd3b2060572` | `i` | `a` | `0x03E85DA0` | `verified_static` | Matched engine RVA target(s): get_blip_from_entity |
+| `0xABBC7BD3B2060572` | `GET_BLIP_FROM_ENTITY` | `N_0xabbc7bd3b2060572` | `i` | `a` | `0x03E85DA0` | `verified_static` | Gets the radar blip handle attached to an entity/player. |
 | `0x58EB2497FA5FEFF1` | `GET_ITEM_INTERACTION_ENTITY_FROM_PED` | `GetItemInteractionEntityFromPed` | `e` | `eh` | `0x044BEEB0` | `verified_static` | Gets the spawned prop entity attached to the active item interaction. |
 | `0x442FF77C7FBBDA3B` | `GET_ITEM_INTERACTION_ITEM_ID` | `GetItemInteractionItemId` | `h` | `eb` | `0x044BEDD0` | `verified_static` | Returns the 32-bit item hash currently in ped's item interaction task. |
 | `0x390A1492955C235D` | `GET_ITEM_INTERACTION_STATE` | `GetItemInteractionState` | `h` | `e` | `0x044BEF20` | `verified_static` | Returns current interaction state hash. |
@@ -729,6 +733,7 @@ Total entries in this index: **2162** (out of **6832** total natives).
 | `0xE31904351FEC1B2A` | `INVENTORY_GET_CHARACTER_INVENTORY_ID` | `N_0xe31904351fec1b2a` | `i` | `h` | `0x03E8A510` | `verified_static` | Resolves character inventory ID from character hash. |
 | `0xE4281958371DFEEC` | `INVENTORY_GET_VEHICLE_INVENTORY_ID` | `N_0xe4281958371dfeec` | `i` | `e` | `0x03E8A330` | `verified_static` | Resolves inventory ID for a vehicle entity. |
 | `0x6BA55EF6A2A154F5` | `IS_FP_VIEW_MODE` | `N_0x6ba55ef6a2a154f5` | `b` | `` | `0x03CD4350` | `verified_static` | Matched engine RVA target(s): is_fp_view_mode |
+| `0x273014C35F437051` | `IS_PED_READY_TO_RENDER` | `IsPedReadyToRender` | `b` | `e` | `0x04BD14F0` | `verified_static` | Returns true once ped MetaPed clothing/textures finish streaming for character selector camera fade-in. |
 | `0x7D0DA88AD501AD08` | `IS_PED_RUNNING_MOBILE_PHONE_TASK` | `IsPedRunningMobilePhoneTask` | `b` | `eb` | `0x04BD18B0` | `verified_static` | Checks whether a ped is currently running the vanilla mobile phone task. |
 | `0x0742F4121381B7F0` | `IS_PED_RUNNING_TASK_ITEM_INTERACTION` | `IsPedRunningTaskItemInteraction` | `b` | `eb` | `0x044C08D0` | `verified_static` | Returns true while ped is running a food/item interaction task. |
 | `0xF06B837EB8A6338C` | `InstantlyFillPedPopulation` | `InstantlyFillPedPopulation` | `-` | `` | `0x04BCF1D0` | `named_upstream` |  |
@@ -920,7 +925,6 @@ Total entries in this index: **2162** (out of **6832** total natives).
 | `0x8671A054988DD514` | `IsPedOnVehicle` | `IsPedOnVehicle` | `b` | `eb` | `0x04BF5C80` | `named_upstream` |  |
 | `0x0667F0282335E6E2` | `IsPedPerformingMeleeAction` | `IsPedPerformingMeleeAction` | `b` | `eih` | `0x04BD1300` | `named_upstream` |  |
 | `0xA7E3A4AAB81B1688` | `IsPedRagdoll` | `IsPedRagdoll` | `b` | `e` | `0x04BD1410` | `named_upstream` |  |
-| `0x273014C35F437051` | `IsPedReadyToRender` | `IsPedReadyToRender` | `b` | `e` | `0x04BD14F0` | `named_upstream` |  |
 | `0x739BA6AEDB4EFF39` | `IsPedReloading` | `IsPedReloading` | `b` | `e` | `0x04BD1550` | `named_upstream` |  |
 | `0x8A378F979DA488B2` | `IsPedRespondingToEvent` | `IsPedRespondingToEvent` | `b` | `eh` | `0x04BD1630` | `named_upstream` |  |
 | `0xBCC0D32988ADA440` | `IsPedRespondingToThreat` | `IsPedRespondingToThreat` | `b` | `e` | `0x04BD16B0` | `named_upstream` |  |
@@ -1087,6 +1091,9 @@ Total entries in this index: **2162** (out of **6832** total natives).
 | `0x60C8B2411C930723` | `LAUNCH_UIAPP_WITH_DEEPLINK` | `N_0x60c8b2411c930723` | `a` | `eiai` | `0x044CCCF0` | `verified_static` | Launches a UIApp with full deeplink struct and returns handle/status. |
 | `0x389BC6BE95B2DDB0` | `LoadCameraDataDict` | `LoadCameraDataDict` | `-` | `i` | `0x03CD4C30` | `named_upstream` |  |
 | `0x5B0D1BD10525D76C` | `LowerForkliftForks` | `LowerForkliftForks` | `-` | `e` | `0x04A8BB50` | `named_upstream` |  |
+| `0x702229C7017811F7` | `METAPED_COMPOSER_ADD_ITEM` | `N_0x702229c7017811f7` | `b` | `ia` | `0x03E82810` | `verified_static` | Adds a clothing/component item to a MetaPed composer context. |
+| `0x3E3C457F9E0D201B` | `METAPED_COMPOSER_ADD_ITEM_EX` | `N_0x3e3c457f9e0d201b` | `b` | `iia` | `0x03E82870` | `verified_static` | Extended MetaPed composer item addition with extra category/slot integer. |
+| `0x0D705C30D6E46F42` | `METAPED_SET_HANDLE_LOD_MASK` | `N_0x0d705c30d6e46f42` | `a` | `eiai` | `0x03E8F640` | `verified_static` | Updates LOD mask / handle info for a ped MetaPed item. |
 | `0x540105F37D54FE21` | `MOBILE_PHONE_TASK_HELPER_A` | `N_0x540105f37d54fe21` | `-` | `ea` | `0x04C128E0` | `verified_static` | Touches mobile phone task core. |
 | `0x90BBF18029130F9D` | `MOBILE_PHONE_TASK_HELPER_B` | `N_0x90bbf18029130f9d` | `-` | `ebb` | `0x04C12E30` | `verified_static` | Sets/toggles mobile phone task state with two booleans. |
 | `0xC0E4642E65478112` | `MOBILE_PHONE_TASK_HELPER_C` | `N_0xc0e4642e65478112` | `-` | `ei` | `0x04C16E80` | `verified_static` | Calls mobile phone task core with ped + integer param. |
@@ -1151,6 +1158,7 @@ Total entries in this index: **2162** (out of **6832** total natives).
 | `0x450048896ACC781D` | `OpenReportugcMenu` | `OpenReportugcMenu` | `-` | `` | `0x044CC2B0` | `named_upstream` |  |
 | `0xD9461ED4177AB5BC` | `OpenSequenceTask` | `OpenSequenceTask` | `-` | `a` | `0x044C1380` | `named_upstream` |  |
 | `0x0D0B08D30A857C71` | `PED_GET_METAB_3A4` | `N_0x0d0b08d30a857c71` | `f` | `e` | `0x04BCDC20` | `verified_static` | Matched engine RVA target(s): ped_get_metab_3a4 |
+| `0x3A50383585BB93AA` | `PED_REPLENISH_ARMOR` | `N_0x3a50383585bb93aa` | `-` | `ei` | `0x04BD7960` | `verified_static` | Sets or replenishes ped armor value (vests / police loadout items). |
 | `0xEBD9415696ACCF5C` | `PED_RESET_METAB_374` | `N_0xebd9415696accf5c` | `-` | `e` | `0x04BC8440` | `verified_static` | Matched engine RVA target(s): ped_reset_metab_374 |
 | `0x150500A642E44E63` | `PED_SET_METABOLISM_388_38C` | `N_0x150500a642e44e63` | `-` | `eff` | `0x04BDA9C0` | `verified_static` | Matched engine RVA target(s): ped_set_metabolism_388_38c |
 | `0xF035151831499B64` | `PED_SET_METABOLISM_3A8` | `N_0xf035151831499b64` | `-` | `ef` | `0x04BD75C0` | `verified_static` | Matched engine RVA target(s): ped_set_metabolism_3a8 |
@@ -1193,10 +1201,15 @@ Total entries in this index: **2162** (out of **6832** total natives).
 | `0xBF463411DC335470` | `Printvector` | `Printvector` | `-` | `v` | `0x03CCFD70` | `named_upstream` |  |
 | `0x778CB5815BD120E1` | `QueueOperationToCreateSortedListOfPhotos` | `QueueOperationToCreateSortedListOfPhotos` | `b` | `` | `0x03C10110` | `named_upstream` |  |
 | `0x25B9A814D864F969` | `QueueSavegameOperation` | `QueueSavegameOperation` | `b` | `i` | `0x03E8EB30` | `named_upstream` |  |
+| `0x115D54F1C14FDA93` | `REMOVE_ALL_METAPED_CATEGORIES` | `N_0x115d54f1c14fda93` | `b` | `e` | `0x03E8F280` | `verified_static` | Clears/resets MetaPed wearable categories on ped before applying a fresh outfit preset. |
 | `0xB6BD7F776A5B4AEC` | `REMOVE_ALL_PED_WEAPONS_OF_CATEGORY` | `N_0xb6bd7f776a5b4aec` | `-` | `eia` | `0x04A8BE80` | `verified_static` | Matched engine RVA target(s): remove_all_ped_weapons_of_category |
 | `0xEA2BB98924C11E6C` | `REMOVE_PED_WEAPONS_OF_TYPE` | `N_0xea2bb98924c11e6c` | `-` | `eia` | `0x04A8C060` | `verified_static` | Matched engine RVA target(s): remove_ped_weapons_of_type |
-| `0xD91AA37E72B91618` | `REMOVE_SHOP_ITEM_BY_CAT` | `N_0xd91aa37e72b91618` | `-` | `ei` | `0x03E8F1D0` | `verified_static` | Matched engine RVA target(s): remove_shop_item_by_cat |
+| `0xD91AA37E72B91618` | `REMOVE_SHOP_ITEM_FROM_PED_BY_CATEGORY` | `N_0xd91aa37e72b91618` | `-` | `ei` | `0x03E8F1D0` | `verified_static` | Removes equipped MetaPed clothing/item matching cat_hash on ped (used to strip shirts/shoes/hats individually). |
 | `0xBAF45734DD937C4E` | `REMOVE_VEH_MOD_ITEM_BY_HASH` | `N_0xbaf45734dd937c4e` | `-` | `ei` | `0x04A8CF40` | `verified_static` | Matched engine RVA target(s): remove_veh_mod_item_by_hash |
+| `0x9E4F889A82485E21` | `REQUEST_METAPED_HANDLE_STREAM` | `N_0x9e4f889a82485e21` | `a` | `iai` | `0x03E8F720` | `verified_static` | Requests streaming for a MetaPed catalog handle. |
+| `0xAC4EF8F92E5C040C` | `REQUEST_METAPED_HANDLE_STREAM_EX` | `N_0xac4ef8f92e5c040c` | `a` | `iibai` | `0x03E8F6B0` | `verified_static` | Requests streaming for a MetaPed item handle. |
+| `0xAAB1DA038E5C18C0` | `REQUEST_METAPED_ITEM_HANDLE_FOR_PED` | `N_0xaab1da038e5c18c0` | `a` | `eiiai` | `0x03E8F570` | `verified_static` | Builds a 12-byte MetaPed item handle for ped + itemHash + variation and requests streaming. |
+| `0x3917CCB414B4228D` | `REQUEST_METAPED_ITEM_HANDLE_VAR` | `N_0x3917ccb414b4228d` | `a` | `iiibai` | `0x03E8F500` | `verified_static` | Builds and streams a MetaPed item handle using explicit metaped type/gender and variation parameters. |
 | `0xC1D326E309B1F532` | `REQUEST_SCRIPT_WITH_NAME_HASH` | `N_0xc1d326e309b1f532` | `a` | `iai` | `0x04461230` | `verified_static` | Requests script stream loading by 32-bit name hash. |
 | `0x11C1E06D679085AE` | `ReactivatePedHeadshotExecuteSlowcam` | `ReactivatePedHeadshotExecuteSlowcam` | `-` | `ebb` | `0x03CD58A0` | `named_upstream` |  |
 | `0x543FAA0BF5D54848` | `RefillAmmoInCurrentPedWeapon` | `RefillAmmoInCurrentPedWeapon` | `b` | `e` | `0x04A8CA20` | `named_upstream` |  |
@@ -1315,13 +1328,15 @@ Total entries in this index: **2162** (out of **6832** total natives).
 | `0xFC2FB742A0E6A6F3` | `SET_EXPLOSIVE_AMMO_CHEAT_INNER` | `N_0xfc2fb742a0e6a6f3` | `-` | `ib` | `0x03E90510` | `verified_static` | Matched engine RVA target(s): set_explosive_ammo_cheat_inner |
 | `0x080FFE81EDA3499E` | `SET_FIRE_AMMO_CHEAT_INNER` | `N_0x080ffe81eda3499e` | `-` | `ib` | `0x03E905E0` | `verified_static` | Matched engine RVA target(s): set_fire_ammo_cheat_inner |
 | `0xCAC66A344CAC8F2A` | `SET_ITEM_INTERACTION_STATE` | `SetItemInteractionState` | `-` | `ehf` | `0x044C3680` | `verified_static` | Updates active item interaction state hash and normalized progress/weight. |
-| `0x08D576189DCC9F68` | `SET_OBJECTIVE_BLIP_ACTIVE` | `N_0x08d576189dcc9f68` | `b` | `ib` | `0x044C3790` | `verified_static` | Matched engine RVA target(s): set_objective_blip_active |
-| `0xEA8C9C6AE5A5C392` | `SET_PED_HEALTH_CANNOT_DIE` | `N_0xea8c9c6ae5a5c392` | `-` | `eib` | `0x04BD9260` | `verified_static` | Matched engine RVA target(s): set_ped_health_cannot_die |
+| `0x08D576189DCC9F68` | `SET_OBJECTIVE_BLIP_ACTIVE` | `N_0x08d576189dcc9f68` | `b` | `ib` | `0x044C3790` | `verified_static` | Marks a job/mission blip as active GPS objective route. |
+| `0xEA8C9C6AE5A5C392` | `SET_PED_HEALTH_CANNOT_DIE` | `N_0xea8c9c6ae5a5c392` | `-` | `eib` | `0x04BD9260` | `verified_static` | Prevents ped from dying outright when health reaches threshold — ideal for RP EMS downed/bleedout systems. |
+| `0x07C52E35B40B2BFB` | `SET_PED_HEALTH_THRESHOLD` | `N_0x07c52e35b40b2bfb` | `-` | `eib` | `0x04BD91E0` | `verified_static` | Sets minimum health clamp threshold on ped health component (pairs with SET_PED_HEALTH_CANNOT_DIE). |
 | `0x895DCFB4698674C9` | `SET_PED_HEIGHT_CM` | `N_0x895dcfb4698674c9` | `b` | `ei` | `0x03E90D90` | `verified_static` | Matched engine RVA target(s): set_ped_height_cm |
 | `0xE87223F8BC3B8547` | `SET_PED_HEIGHT_FT_IN` | `N_0xe87223f8bc3b8547` | `b` | `eii` | `0x03E90D20` | `verified_static` | Matched engine RVA target(s): set_ped_height_ft_in |
 | `0x8FF7D24E3A0C8899` | `SET_PED_REL_GROUP_DEFAULT` | `N_0x8ff7d24e3a0c8899` | `-` | `ei` | `0x04BDAA60` | `verified_static` | Matched engine RVA target(s): set_ped_rel_group_default |
 | `0xEE6A12B8EBB94842` | `SET_PED_REL_GROUP_HASH` | `N_0xee6a12b8ebb94842` | `-` | `eh` | `0x04BDA2A0` | `verified_static` | Matched engine RVA target(s): set_ped_rel_group_hash |
 | `0xD1E1C64DF6DEA04F` | `SET_PED_STANCE` | `N_0xd1e1c64df6dea04f` | `-` | `eib` | `0x04BDA0C0` | `verified_static` | Matched engine RVA target(s): set_ped_stance |
+| `0x895CEAF912BFC7FF` | `SET_PLAYER_MODEL` | `SetPlayerModel` | `-` | `ihb` | `0x044FCDC0` | `verified_static` | Switches the local player ped model after RequestModel(modelHash) and HasModelLoaded(modelHash). |
 | `0x9D27516D9F8BE4F7` | `SET_PLAYER_RADIO_STATION_SPEC` | `N_0x9d27516d9f8be4f7` | `b` | `a` | `0x04BF7570` | `verified_static` | Matched engine RVA target(s): set_player_radio_station_spec |
 | `0x2A600D742A318BD9` | `SET_PORTABLE_CARRY_ENABLED_INNER` | `N_0x2a600d742a318bd9` | `-` | `eb` | `0x03C15B90` | `verified_static` | Matched engine RVA target(s): set_portable_carry_enabled_inner |
 | `0x80F03F9F84F9BF26` | `SET_RADAR_ZOOM_RANGE` | `N_0x80f03f9f84f9bf26` | `-` | `fb` | `0x044C3BE0` | `verified_static` | Matched engine RVA target(s): set_radar_zoom_range |
@@ -1329,12 +1344,15 @@ Total entries in this index: **2162** (out of **6832** total natives).
 | `0x2A5FB5EBF1CD7145` | `SET_RELATIONSHIP_MIN_FLOOR` | `N_0x2a5fb5ebf1cd7145` | `-` | `i` | `0x045088B0` | `verified_static` | Matched engine RVA target(s): set_relationship_min_floor |
 | `0xB99BA0E3611EFFBB` | `SET_TEMPERAMENT_LOCK` | `N_0xb99ba0e3611effbb` | `-` | `ii` | `0x04508C60` | `verified_static` | Matched engine RVA target(s): set_temperament_lock |
 | `0x4FA3A918D3A62600` | `SET_TEMPERAMENT_SCORE` | `N_0x4fa3a918d3a62600` | `-` | `hf` | `0x04508D50` | `verified_static` | Matched engine RVA target(s): set_temperament_score |
+| `0x148D253A58F70D6A` | `SET_VEHICLE_DOOR_SHUT` | `N_0x148d253a58f70d6a` | `-` | `eib` | `0x04A92CE0` | `verified_static` | Closes a specific vehicle door index (useful for trunk/hood RP commands). |
+| `0x09BC1070B32D8BD9` | `SET_VEHICLE_HEADLIGHTS` | `N_0x09bc1070b32d8bd9` | `-` | `eb` | `0x04A926F0` | `verified_static` | Toggles vehicle headlights state. |
 | `0x0E6AB09603F21411` | `SET_WATER_HEIGHT_OFFSET` | `N_0x0e6ab09603f21411` | `-` | `f` | `0x04A8FAF0` | `verified_static` | Matched engine RVA target(s): set_water_height_offset |
 | `0x077EC09603F21411` | `SET_WATER_SEA_STATE` | `N_0x077ec09603f21411` | `-` | `ib` | `0x04A8C360` | `verified_static` | Matched engine RVA target(s): set_water_sea_state |
 | `0x003FFFFFFFFFFFFF` | `SPEECH_REQ_HEAP_FREE` | `N_0x003fffffffffffff` | `?` | `` | `0x04045590` | `verified_static` | Matched engine RVA target(s): speech_req_heap_free |
 | `0xABA16E88DDC31078` | `START_ITEM_INTERACTION` | `N_0xaba16e88ddc31078` | `b` | `ea` | `0x044C40D0` | `candidate` | Strong candidate for starting an item interaction on a ped. Exact 2nd-arg ('a') struct layout is currently unknown without runtime/decompiler trace. |
 | `0x1901FB8088931194` | `START_SCRIPT_FIRE_HANDLE` | `N_0x1901fb8088931194` | `a` | `vvfff` | `0x03C04D30` | `verified_static` | Matched engine RVA target(s): start_script_fire_handle |
 | `0x56DA22EEE710CD38` | `START_SCRIPT_FIRE_TIMED` | `N_0x56da22eee710cd38` | `-` | `vvffff` | `0x03C04CA0` | `verified_static` | Matched engine RVA target(s): start_script_fire_timed |
+| `0x03660B6150CC4169` | `STREAM_AND_APPLY_METAPED_OUTFIT` | `N_0x03660b6150cc4169` | `b` | `ebbib` | `0x04BFA170` | `verified_static` | Streams and equips a MetaPed outfit preset on ped. |
 | `0x8949756EA89C6027` | `SaveHighQualityPhoto` | `SaveHighQualityPhoto` | `b` | `b` | `0x03C12140` | `named_upstream` |  |
 | `0xA1F17A1773FC3294` | `ScriptOverrideEntityLootTablePermanent` | `ScriptOverrideEntityLootTablePermanent` | `b` | `eh` | `0x03C12190` | `named_upstream` |  |
 | `0x817C8283C31C04E9` | `ScriptThreadIteratorGetNextThreadId` | `ScriptThreadIteratorGetNextThreadId` | `i` | `` | `0x04461F50` | `named_upstream` |  |
@@ -1649,7 +1667,6 @@ Total entries in this index: **2162** (out of **6832** total natives).
 | `0x920468BD6B92B932` | `SetPlayerHasDiscoveredCharacterNameSp` | `SetPlayerHasDiscoveredCharacterNameSp` | `-` | `iihbb` | `0x04507EF0` | `named_upstream` |  |
 | `0x14308F2177663DBB` | `SetPlayerHealthRechargeMultiplier` | `SetPlayerHealthRechargeMultiplier` | `-` | `if` | `0x04507FD0` | `named_upstream` |  |
 | `0x04319582B1596E77` | `SetPlayerLocalAccuracyFloorModifier` | `SetPlayerLocalAccuracyFloorModifier` | `-` | `if` | `0x04508200` | `named_upstream` |  |
-| `0x895CEAF912BFC7FF` | `SetPlayerModel` | `SetPlayerModel` | `-` | `ihb` | `0x044FCDC0` | `named_upstream` |  |
 | `0x7E33202D1FBB8210` | `SetPlayerSimulateAiming` | `SetPlayerSimulateAiming` | `-` | `ib` | `0x04508250` | `named_upstream` |  |
 | `0xC13AA2AD9E8B21B2` | `SetPlayerSwitchOutro` | `SetPlayerSwitchOutro` | `-` | `vvffi` | `0x04462720` | `named_upstream` |  |
 | `0xBFE18CFD29956BE0` | `SetPlayerTargetingMode` | `SetPlayerTargetingMode` | `-` | `ib` | `0x04508580` | `named_upstream` |  |
@@ -2085,7 +2102,6 @@ Total entries in this index: **2162** (out of **6832** total natives).
 | `0xB48B18AC6B115480` | `VEH_SET_ENGINE_FLAG_HANDLE` | `N_0xb48b18ac6b115480` | `-` | `eb` | `0x04A96270` | `verified_static` | Matched engine RVA target(s): veh_set_engine_flag_handle |
 | `0x9329D1192BF3BB2D` | `VEH_SET_EXTRA_BIT1` | `N_0x9329d1192bf3bb2d` | `-` | `ei` | `0x04A8E110` | `verified_static` | Matched engine RVA target(s): veh_set_extra_bit1 |
 | `0x20040CD6E8318D64` | `VEH_SET_FUEL_RATE` | `N_0x20040cd6e8318d64` | `-` | `ef` | `0x04A8C300` | `verified_static` | Matched engine RVA target(s): veh_set_fuel_rate |
-| `0x09BC1070B32D8BD9` | `VEH_SET_HEADLIGHTS_NATIVE` | `N_0x09bc1070b32d8bd9` | `-` | `eb` | `0x04A926F0` | `verified_static` | Matched engine RVA target(s): veh_set_headlights_native |
 | `0xF1A556FF345A1F7A` | `VEH_SET_HIGHBEAMS_NATIVE` | `N_0xf1a556ff345a1f7a` | `-` | `eb` | `0x04A92750` | `verified_static` | Matched engine RVA target(s): veh_set_highbeams_native |
 | `0xBA00E44BE991C666` | `VEH_SET_LIVERY_BYTE` | `N_0xba00e44be991c666` | `-` | `eb` | `0x04A8E440` | `verified_static` | Matched engine RVA target(s): veh_set_livery_byte |
 | `0xAD1695F626AD9EE8` | `VEH_SET_MAX_MIN_GEAR` | `N_0xad1695f626ad9ee8` | `-` | `eii` | `0x04A93D90` | `verified_static` | Matched engine RVA target(s): veh_set_max_min_gear |
@@ -2105,7 +2121,6 @@ Total entries in this index: **2162** (out of **6832** total natives).
 | `0x8C63A2329E25363C` | `ViChargeSpecialAbility` | `ViChargeSpecialAbility` | `-` | `eifbb` | `0x044FCBF0` | `named_upstream` |  |
 | `0x8FF02DDB3D89C6BE` | `ViCrashNowInt` | `ViCrashNowInt` | `-` | `i` | `0x03CCFB90` | `named_upstream` |  |
 | `0x2F379AA0F02C1306` | `ViCrashNowString` | `ViCrashNowString` | `-` | `a` | `0x03CCFBE0` | `named_upstream` |  |
-| `0x84FAC91ED5FE7B56` | `ViCreatePedAsync` | `ViCreatePedAsync` | `a` | `avfbbbaaibei` | `0x04BC8CF0` | `named_upstream` |  |
 | `0xE964952958DEF7B3` | `ViCreateVehicleAsync` | `ViCreateVehicleAsync` | `a` | `aaaaaaaaaaaaai` | `0x04A80260` | `named_upstream` |  |
 | `0x369B62E9F091CA37` | `ViCreateWorldItemAsync` | `ViCreateWorldItemAsync` | `a` | `aaaaaaaaaaaaaaaaaaai` | `0x04A803B0` | `named_upstream` |  |
 | `0xFBAEC2554BC03245` | `ViFillPlayerSpecialAbilityPart` | `ViFillPlayerSpecialAbilityPart` | `-` | `eii` | `0x04505C50` | `named_upstream` |  |
