@@ -26,6 +26,7 @@ Plus:
 | [`data/controls.json`](data/controls.json) | Verified `.rdata` `INPUT_*` control hashes anchored around `INPUT_PHONE` |
 | [`data/items_and_anims.json`](data/items_and_anims.json) | Curated Food, Drink, Alcohol, Medical, Smokes, Tech/Phone items and animations |
 | [`docs/CHAR_SELECTOR_RP.md`](docs/CHAR_SELECTOR_RP.md) | Character Selector (Ped + MetaPed Wardrobe + Camera) & Core RP Natives (Police, EMS, Vehicle, Blips) |
+| [`docs/RP_DATA_CATALOGS.md`](docs/RP_DATA_CATALOGS.md) | Curated Peds, Vehicles, Weapons, Props, AnimDicts & Door Tunings from [DurtyFree/gta-vi-data-dumps](https://github.com/DurtyFree/gta-vi-data-dumps) |
 | [`docs/RESEARCH_HIGHLIGHTS.md`](docs/RESEARCH_HIGHLIGHTS.md) | Deep-dive static analysis: Radial Wheel Disable, Food/Object Spawning, Vanilla Phone / UIApps |
 | [`docs/NATIVES_NAMED.md`](docs/NATIVES_NAMED.md) | Auto-generated table of all named & discovered natives (`2,177` entries) |
 | [`docs/NATIVES_RVA_MATCHED.md`](docs/NATIVES_RVA_MATCHED.md) | `213` natives linked directly to engine function RVAs |
